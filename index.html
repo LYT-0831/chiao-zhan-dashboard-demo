@@ -4010,6 +4010,18 @@ ${shipCalloutHtml}`;
 
       ${dongBranchBtnHtml}
 
+      <div class="callout" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:14px;">
+
+        <b style="margin-right:4px;">客戶排行榜：</b>
+
+        <button type="button" class="improve-btn" data-dong-ranking-open="combined" style="padding:7px 12px;">東澤整合全客戶排行</button>
+
+        <button type="button" class="improve-btn" data-dong-ranking-open="material" style="padding:7px 12px;">物料客戶排行</button>
+
+        <button type="button" class="improve-btn" data-dong-ranking-open="product" style="padding:7px 12px;">製品／其他客戶排行</button>
+
+      </div>
+
       <div class="kpis">
 
         <div class="kpi"><small>${dongOrdLabel}</small><b class="purple">${dzOrdUnits}</b><div class="note">已出貨履約：${dzShpUnits}（${wan(activeShippedNet)}）</div></div>
@@ -6536,6 +6548,17 @@ function renderProductDrilldownHtml(mode, drillMonth, cutoffDate, currentSort, e
 
 
 
+function getDongQueryCutoff(summaryObj){
+ const s=summaryObj?.s||{};
+ const ordersMeta=DYN?.sourcesMeta?.orders||{};
+ const dataEnd=ordersMeta.coverageEnd||ordersMeta.latest||LATEST;
+ const candidates=(mode==='day')
+  ? [summaryObj?.eff,s.effectiveEnd,s.end,dataEnd]
+  : [s.effectiveEnd,s.end,dataEnd];
+ const valid=candidates.filter(v=>/^\d{4}-\d{2}-\d{2}$/.test(v||''));
+ return valid.length?valid.sort()[0]:(summaryObj?.eff||picker.value||dataEnd);
+}
+
 function getDongDecision(summaryObj){
  const s=summaryObj.s;
  const mk=mgmtKey(s?.end || selected);
@@ -6568,7 +6591,7 @@ function getDongDecision(summaryObj){
   rows:lowGmClients.slice(0,5).map(c=>[c.name,money(c.net)+' / '+(c.unit_str || (c.units?.['片'] ? fmt(c.units['片'])+' 片' : (c.qty!=null?fmt(c.qty)+' 片':'-'))),(c.gm!=null?c.gm.toFixed(2)+'%':'不適用')+`（毛利 ${money(c.margin)}）`]),
   headers:['查核客戶','訂單淨額 / 數量','毛利率 / 毛利額'],
   drillMonth:((isWeek||isDay)?(summaryObj.key || selected):mk),
-  cutoffDate:(s?.end || (typeof selected !== 'undefined' ? selected : picker.value))
+  cutoffDate:getDongQueryCutoff(summaryObj)
  };
 }
 
@@ -7133,7 +7156,7 @@ function getDongProductDecision(summaryObj){
   rows:lowGmClients.slice(0,5).map(c=>[c.name,money(c.net)+' / '+(c.unit_str || ((c.units?.['片']?fmt(c.units['片'])+' 片':'')+(c.units?.['個']?(c.units?.['片']?'、':'')+fmt(c.units['個'])+' 個':'')||'-')),(c.gm!=null?c.gm.toFixed(2)+'%':'不適用')+`（毛利 ${money(c.margin)}）`]),
   headers:['查核客戶','訂單淨額 / 數量（片/個）','毛利率 / 毛利額'],
   drillMonth:(isWeek?(summaryObj.key || selected):mk),
-  cutoffDate:(s?.end || (typeof selected !== 'undefined' ? selected : picker.value))
+  cutoffDate:getDongQueryCutoff(summaryObj)
  };
 }
 
@@ -8367,6 +8390,30 @@ const priorOpen=openImprove;openImprove=function(id){
 
 
 document.addEventListener('click',e=>{
+
+ const dongRankingOpenBtn=e.target.closest('[data-dong-ranking-open]');
+
+ if(dongRankingOpenBtn&&dongRankingOpenBtn.dataset.dongRankingOpen){
+
+  const rankingType=dongRankingOpenBtn.dataset.dongRankingOpen;
+
+  if(rankingType==='product'){
+
+   openImprove('dongProduct');
+
+   document.querySelector('#decisionDetail [data-dong-prod-tab="clients"]')?.click();
+
+  }else{
+
+   openImprove('dong');
+
+   if(rankingType==='material') document.querySelector('#decisionDetail [data-dong-tab="clients"]')?.click();
+
+  }
+
+  return;
+
+ }
 
  const dongSummaryExpandBtn=e.target.closest('[data-dong-summary-expand]');
 

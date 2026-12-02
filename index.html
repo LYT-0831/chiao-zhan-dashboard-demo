@@ -2,9 +2,9 @@
 
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 
-<title>巧展｜董事長營運洞察（11/22 出退整合版）</title>
+<title>巧展｜董事長營運洞察（11/29 出退整合版）</title>
 
-<script src="./dashboard_data_core.js?v=20261122"></script>
+<script src="./dashboard_data_core.js?v=20261129-opt2"></script>
 <script>
   // 統一由 index.html 管理本次正式部署版本，全域資料檔與分檔自動連動
   window.BUNDLE_VERSION = '20261122';
@@ -118,7 +118,7 @@ main{padding:14px 12px 40px}.block{background:#fff;border:1px solid var(--line);
 
 </style></head><body>
 
-<header><div class="wrap"><div class="brand-row"><div class="brand">巧展實業｜董事長營運洞察</div><div class="badge" id="sourceBadge">動態管線接入版｜最新 2026/11/22</div></div><h1 id="title"></h1><div class="period" id="period"></div><div class="controls"><div class="datebox"><button id="prevBtn">‹</button><input id="datePicker" type="date"><span id="weekdayBadge" class="weekday-badge weekday"></span><button id="nextBtn">›</button></div><div class="switch"><button class="mode" data-mode="day">日</button><button class="mode" data-mode="week">週</button><button class="mode active" data-mode="month">月</button><button class="mode" data-mode="ytd">YTD</button></div></div>
+<header><div class="wrap"><div class="brand-row"><div class="brand">巧展實業｜董事長營運洞察</div><div class="badge" id="sourceBadge">動態管線接入版｜最新 2026/11/29</div></div><h1 id="title"></h1><div class="period" id="period"></div><div class="controls"><div class="datebox"><button id="prevBtn">‹</button><input id="datePicker" type="date"><span id="weekdayBadge" class="weekday-badge weekday"></span><button id="nextBtn">›</button></div><div class="switch"><button class="mode" data-mode="day">日</button><button class="mode" data-mode="week">週</button><button class="mode active" data-mode="month">月</button><button class="mode" data-mode="ytd">YTD</button></div></div>
 
 <div id="monthCompareBar" style="display:none;margin-top:10px;padding:8px 14px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;font-size:12px;align-items:center;gap:14px;flex-wrap:wrap;">
 
@@ -142,9 +142,9 @@ main{padding:14px 12px 40px}.block{background:#fff;border:1px solid var(--line);
 
   <span id="monthCompareNote" style="color:#64748b;font-size:11px;"></span>
 
-</div><div class="data-note" id="dataNote"></div><div class="data-note" id="sourceStatusBar" style="display:flex;gap:14px;flex-wrap:wrap;background:#edf4fb;border:1px solid #c9dcf0;color:#153e72;font-size:12px;"><span>📦 <b>訂單資料：</b>涵蓋至 <b id="statOrdersCoverage">2026/11/22</b>（最後訂單 <b id="statOrdersLastTrade">2026/11/21</b>）</span><span>✍️ <b>每日簽核：</b>最新記錄至 <b id="statSignDate">2026/11/22</b></span><span>📑 <b>正式營業實績：</b>更新至 <b id="statActualDate">10 月</b>（正式月報）</span><span>⚙️ <b>設備實際產量：</b>更新至 <b id="statEquipDate">10 月</b>（正式月報）</span></div><div class="nav"><a href="#summary">本期先看</a><a href="#indicatorMap">七指標</a><a href="#overview">摘要</a><a href="#machine">設備</a><a href="#signoff">簽核</a><a href="#target">目標</a><a href="#customer">核心客戶</a><a href="#new">新客</a><a href="#dormant">舊客</a><a href="#shipment">未出貨</a><a href="#product">產品</a><a href="#dong">東澤</a></div></div></header>
+</div><div class="data-note" id="dataNote"></div><div class="data-note" id="sourceStatusBar" style="display:flex;gap:14px;flex-wrap:wrap;background:#edf4fb;border:1px solid #c9dcf0;color:#153e72;font-size:12px;"><span>📦 <b>訂單資料：</b>涵蓋至 <b id="statOrdersCoverage">2026/11/29</b>（最後訂單 <b id="statOrdersLastTrade">2026/11/21</b>）</span><span>✍️ <b>每日簽核：</b>最新記錄至 <b id="statSignDate">2026/11/29</b></span><span>📑 <b>正式營業實績：</b>更新至 <b id="statActualDate">10 月</b>（正式月報）</span><span>⚙️ <b>設備實際產量：</b>更新至 <b id="statEquipDate">10 月</b>（正式月報）</span></div><div class="nav"><a href="#summary">本期先看</a><a href="#indicatorMap">七指標</a><a href="#overview">摘要</a><a href="#machine">設備</a><a href="#signoff">簽核</a><a href="#target">目標</a><a href="#customer">核心客戶</a><a href="#new">新客</a><a href="#dormant">舊客</a><a href="#shipment">未出貨</a><a href="#product">產品</a><a href="#dong">東澤</a></div></div></header>
 <div id="shipmentNoticeBanner" style="background:#e0f2fe;border-bottom:1px solid #bae6fd;padding:8px 18px;font-size:12px;color:#0369a1;display:flex;align-items:center;justify-content:space-between;">
-  <span>📦 <b>11/22 出退整合版：</b>依巧展 ERP 截至 2026/11/22 完整訂單（含出退）與簽核資料建置，全指標採「實際出貨日認列出貨、實際出退日認列退貨」之出退整合口徑，完工未出貨採獨立工單快照，每日簽核更新至 11/22。<span style="display:inline-block;margin-left:6px;color:#0369a1;font-size:11px;">（⚠️ 退貨成本與毛利係依原料製程比例估算之試算口徑，待 ERP 正式銷退成本認列報表審定，未宣稱財務對帳全數完成）</span></span>
+  <span>📦 <b>11/29 出退整合版：</b>依巧展 ERP 截至 2026/11/29 完整訂單（含出退）與簽核資料建置，全指標採「實際出貨日認列出貨、實際出退日認列退貨」之出退整合口徑，完工未出貨採獨立工單快照，每日簽核更新至 11/29。<span style="display:inline-block;margin-left:6px;color:#0369a1;font-size:11px;">（⚠️ 退貨成本與毛利係依原料製程比例估算之試算口徑，待 ERP 正式銷退成本認列報表審定，未宣稱財務對帳全數完成）</span></span>
   <span style="font-weight:bold;color:#0284c7;background:#fff;padding:2px 8px;border-radius:12px;border:1px solid #7dd3fc;">獨立驗證版</span>
 </div>
 
@@ -234,7 +234,7 @@ main{padding:14px 12px 40px}.block{background:#fff;border:1px solid var(--line);
 
 <section class="block" id="dong"><div class="block-title purplebar">東澤分析專區</div><div class="content" id="dongContent"></div><div class="improve-footer"><button class="improve-btn" data-improve="dong">查看改善方式</button></div></section>
 
-<div class="footer">出貨單／訂單最新至 2026/11/22，簽核至 2026/11/22；巧展管理月 26～25；月度資料（營業實績、設備產能、製品生產、大圖廠務）已更新至 2026 年 10 月，其餘動態接入。</div>
+<div class="footer">出貨單／訂單最新至 2026/11/29，簽核至 2026/11/29；巧展管理月 26～25；月度資料（營業實績、設備產能、製品生產、大圖廠務）已更新至 2026 年 10 月，其餘動態接入。</div>
 
 </main>
 
@@ -250,7 +250,7 @@ const EQUIP={"2026-01": [{"name": "FLORA", "code": "I005", "capacity": 22000.0, 
 
 const PROD={"2026-01": {"finished": [{"process": "NC", "qty": 200, "area": 1135, "avg": 5.675}, {"process": "車動", "qty": 18857, "area": 18672, "avg": 0.9901893196160577}, {"process": "組立", "qty": 2538, "area": 3988.5, "avg": 1.5715130023640662}, {"process": "雷射", "qty": 6853, "area": 10519.5, "avg": 1.5350211586166642}], "largeformat": [{"process": "美工", "qty": 26252.5, "area": 364125.0, "avg": 13.8701}, {"process": "大機輸出", "qty": 3334.0, "area": 225117.0, "avg": 67.5216}, {"process": "小機輸出", "qty": 16378.0, "area": 126609.5, "avg": 7.7305}, {"process": "UV輸出", "qty": 6315.0, "area": 16420.0, "avg": 2.6002}, {"process": "後製", "qty": 46258.0, "area": 517813.5, "avg": 11.194}]}, "2026-02": {"finished": [{"process": "NC", "qty": 785, "area": 1763.5, "avg": 2.246496815286624}, {"process": "車動", "qty": 19259.8, "area": 19965, "avg": 1.0366151258060832}, {"process": "組立", "qty": 2146, "area": 4554.5, "avg": 2.1223205964585277}, {"process": "雷射", "qty": 5122, "area": 7503, "avg": 1.464857477547833}], "largeformat": [{"process": "美工", "qty": 23488.0, "area": 283887.5, "avg": 12.0865}, {"process": "大機輸出", "qty": 2889.0, "area": 175292.0, "avg": 60.6757}, {"process": "小機輸出", "qty": 13053.0, "area": 95722.5, "avg": 7.3334}, {"process": "UV輸出", "qty": 7620.0, "area": 12614.0, "avg": 1.6554}, {"process": "後製", "qty": 34307.0, "area": 351493.0, "avg": 10.2455}]}, "2026-03": {"finished": [{"process": "NC", "qty": 175, "area": 538, "avg": 3.0742857142857143}, {"process": "車動", "qty": 18315, "area": 24124.5, "avg": 1.317199017199017}, {"process": "組立", "qty": 2397, "area": 4870, "avg": 2.031706299541093}, {"process": "雷射", "qty": 6852, "area": 11228.5, "avg": 1.6387186223000583}], "largeformat": [{"process": "美工", "qty": 22236.0, "area": 344075.0, "avg": 15.4738}, {"process": "大機輸出", "qty": 3847.0, "area": 210603.0, "avg": 54.7447}, {"process": "小機輸出", "qty": 11670.0, "area": 119571.5, "avg": 10.2461}, {"process": "UV輸出", "qty": 6156.0, "area": 13135.5, "avg": 2.1338}, {"process": "後製", "qty": 30199.0, "area": 447259.5, "avg": 14.8104}]}, "2026-04": {"finished": [{"process": "NC", "qty": 218, "area": 1194, "avg": 5.477064220183486}, {"process": "車動", "qty": 63309.4, "area": 22172, "avg": 0.3502165555194015}, {"process": "組立", "qty": 2411, "area": 5969.5, "avg": 2.475943591870593}, {"process": "雷射", "qty": 8138, "area": 14163, "avg": 1.740353895305972}], "largeformat": [{"process": "美工", "qty": 33931.0, "area": 376194.0, "avg": 11.087}, {"process": "大機輸出", "qty": 4284.0, "area": 228983.0, "avg": 53.4507}, {"process": "小機輸出", "qty": 17578.0, "area": 131281.0, "avg": 7.4685}, {"process": "UV輸出", "qty": 11929.0, "area": 16460.5, "avg": 1.3799}, {"process": "後製", "qty": 37830.0, "area": 471459.0, "avg": 12.4626}]}, "2026-05": {"finished": [{"process": "NC", "qty": 267, "area": 949, "avg": 3.554307116104869}, {"process": "車動", "qty": 10243, "area": 21482.5, "avg": 2.0972859513814313}, {"process": "組立", "qty": 2020, "area": 4345.5, "avg": 2.151237623762376}, {"process": "雷射", "qty": 5888, "area": 10861, "avg": 1.8445991847826086}], "largeformat": [{"process": "美工", "qty": 24115.0, "area": 292866.0, "avg": 12.1446}, {"process": "大機輸出", "qty": 3508.0, "area": 165085.0, "avg": 47.0596}, {"process": "小機輸出", "qty": 13330.0, "area": 114314.0, "avg": 8.5757}, {"process": "UV輸出", "qty": 5034.0, "area": 13165.5, "avg": 2.6153}, {"process": "後製", "qty": 30058.0, "area": 368486.0, "avg": 12.2592}]}, "2026-06": {"finished": [{"process": "NC", "qty": 3051, "area": 3594, "avg": 1.1779744346116028}, {"process": "車動", "qty": 31046, "area": 29396.5, "avg": 0.9468691618888102}, {"process": "組立", "qty": 5280, "area": 6376, "avg": 1.2075757575757575}, {"process": "雷射", "qty": 12530, "area": 12468, "avg": 0.9950518754988029}], "largeformat": [{"process": "美工", "qty": 39274.0, "area": 404240.0, "avg": 10.2928}, {"process": "大機輸出", "qty": 3959.0, "area": 260942.0, "avg": 65.9111}, {"process": "小機輸出", "qty": 14042.0, "area": 118914.0, "avg": 8.4685}, {"process": "UV輸出", "qty": 20961.0, "area": 23850.0, "avg": 1.1378}, {"process": "後製", "qty": 27281.0, "area": 358799.0, "avg": 13.152}]}, "2026-07": {"finished": [{"process": "NC", "qty": 1530, "area": 2875.5, "avg": 1.8794117647058823}, {"process": "車動", "qty": 14872.4, "area": 22594, "avg": 1.5191899088243996}, {"process": "組立", "qty": 4968, "area": 4786.5, "avg": 0.9634661835748792}, {"process": "雷射", "qty": 7436, "area": 9994, "avg": 1.3440021516944594}], "largeformat": [{"process": "美工", "qty": 23221.0, "area": 329236.5, "avg": 14.1784}, {"process": "大機輸出", "qty": 3145.0, "area": 215688.0, "avg": 68.5812}, {"process": "小機輸出", "qty": 11319.0, "area": 101722.0, "avg": 8.9868}, {"process": "UV輸出", "qty": 7436.0, "area": 14512.5, "avg": 1.9517}, {"process": "後製", "qty": 23442.0, "area": 364541.0, "avg": 15.5508}]}, "2026-08": {"finished": [{"process": "NC", "qty": 7604, "area": 8270, "avg": 1.087585481325618}, {"process": "車動", "qty": 13620.4, "area": 27736, "avg": 2.0363572288625886}, {"process": "組立", "qty": 2584, "area": 5662, "avg": 2.1911764705882355}, {"process": "雷射", "qty": 9556, "area": 14469, "avg": 1.5141272498953537}], "largeformat": [{"process": "美工", "qty": 28370.0, "area": 430920.0, "avg": 15.1893}, {"process": "大機輸出", "qty": 4693.0, "area": 285583.0, "avg": 60.853}, {"process": "小機輸出", "qty": 17029.0, "area": 131600.0, "avg": 7.728}, {"process": "UV輸出", "qty": 6749.0, "area": 16787.0, "avg": 2.4873}, {"process": "後製", "qty": 27997.0, "area": 344998.0, "avg": 12.3227}]}, "2026-09": {"finished": [{"process": "NC", "qty": 422, "area": 1154.5, "avg": 2.735781990521327}, {"process": "鑽", "qty": 21193, "area": 32675, "avg": 1.5417826640871986}, {"process": "拋光", "qty": 2776, "area": 5520.5, "avg": 1.9886527377521614}, {"process": "雷射", "qty": 8239, "area": 13595.5, "avg": 1.650139580046122}], "largeformat": [{"process": "美工", "qty": 38215.0, "area": 558913.5, "avg": 14.6255}, {"process": "大機輸出", "qty": 6362.0, "area": 389647.0, "avg": 61.246}, {"process": "小機輸出", "qty": 21550.0, "area": 157297.0, "avg": 7.2992}, {"process": "UV輸出", "qty": 9656.0, "area": 20706.0, "avg": 2.1444}, {"process": "後製", "qty": 33310.0, "area": 267030.0, "avg": 8.0165}]}, "2026-10": {"finished": [{"process": "NC", "qty": 960.0, "area": 1655.5, "avg": 1.7244791666666666}, {"process": "車動", "qty": 22863.0, "area": 38764.5, "avg": 1.6955123999475135}, {"process": "組立", "qty": 3214.0, "area": 5070.0, "avg": 1.5774735532047293}, {"process": "雷射", "qty": 5780.0, "area": 8348.0, "avg": 1.4442906574394463}], "largeformat": [{"process": "美工", "qty": 26150.0, "area": 447228.5, "avg": 17.1024}, {"process": "大機輸出", "qty": 5657.0, "area": 314769.0, "avg": 55.6424}, {"process": "小機輸出", "qty": 15338.0, "area": 120907.0, "avg": 7.8828}, {"process": "UV輸出", "qty": 4115.0, "area": 10897.5, "avg": 2.6482}, {"process": "後製", "qty": 20158.0, "area": 187176.0, "avg": 9.2854}]}};
 
-const SIGN={"2026-01": {"total": 50630, "manager": 7870, "onsite": 42760, "manager_share": 15.54, "onsite_share": 84.46, "admin": 6574, "admin1": 14, "Dora": 1282}, "2026-02": {"total": 39776, "manager": 7517, "onsite": 32259, "manager_share": 18.9, "onsite_share": 81.1, "admin": 6481, "admin1": 11, "Dora": 1025}, "2026-03": {"total": 47135, "manager": 9525, "onsite": 37610, "manager_share": 20.21, "onsite_share": 79.79, "admin": 8223, "admin1": 11, "Dora": 1291}, "2026-04": {"total": 51134, "manager": 11438, "onsite": 39696, "manager_share": 22.37, "onsite_share": 77.63, "admin": 10160, "admin1": 1, "Dora": 1277}, "2026-05": {"total": 49251, "manager": 11750, "onsite": 37501, "manager_share": 23.86, "onsite_share": 76.14, "admin": 10376, "admin1": 5, "Dora": 1369}, "2026-06": {"total": 51925, "manager": 14322, "onsite": 37603, "manager_share": 27.58, "onsite_share": 72.42, "admin": 13024, "admin1": 8, "Dora": 1290}, "2026-07": {"total": 44310, "manager": 10997, "onsite": 33313, "manager_share": 24.82, "onsite_share": 75.18, "admin": 9702, "admin1": 5, "Dora": 1290}, "2026-08": {"total": 53695, "manager": 14316, "onsite": 39379, "manager_share": 26.66, "onsite_share": 73.34, "admin": 13285, "admin1": 12, "Dora": 1019}, "2026-09": {"total": 58645, "manager": 18914, "onsite": 39731, "manager_share": 32.25, "onsite_share": 67.75, "admin": 18094, "admin1": 4, "Dora": 816}, "2026-10": {"total": 47503, "manager": 15313, "onsite": 32190, "manager_share": 32.24, "onsite_share": 67.76, "admin": 14707, "admin1": 6, "Dora": 600}, "2026-11": {"total": 50436, "manager": 17680, "onsite": 32756, "manager_share": 35.05, "onsite_share": 64.95, "admin": 17019, "admin1": 5, "Dora": 656}};
+const SIGN={"2026-01": {"total": 50630, "manager": 7870, "onsite": 42760, "manager_share": 15.54, "onsite_share": 84.46, "admin": 6574, "admin1": 14, "Dora": 1282}, "2026-02": {"total": 39776, "manager": 7517, "onsite": 32259, "manager_share": 18.9, "onsite_share": 81.1, "admin": 6481, "admin1": 11, "Dora": 1025}, "2026-03": {"total": 47135, "manager": 9525, "onsite": 37610, "manager_share": 20.21, "onsite_share": 79.79, "admin": 8223, "admin1": 11, "Dora": 1291}, "2026-04": {"total": 51134, "manager": 11438, "onsite": 39696, "manager_share": 22.37, "onsite_share": 77.63, "admin": 10160, "admin1": 1, "Dora": 1277}, "2026-05": {"total": 49251, "manager": 11750, "onsite": 37501, "manager_share": 23.86, "onsite_share": 76.14, "admin": 10376, "admin1": 5, "Dora": 1369}, "2026-06": {"total": 51925, "manager": 14322, "onsite": 37603, "manager_share": 27.58, "onsite_share": 72.42, "admin": 13024, "admin1": 8, "Dora": 1290}, "2026-07": {"total": 44310, "manager": 10997, "onsite": 33313, "manager_share": 24.82, "onsite_share": 75.18, "admin": 9702, "admin1": 5, "Dora": 1290}, "2026-08": {"total": 53695, "manager": 14316, "onsite": 39379, "manager_share": 26.66, "onsite_share": 73.34, "admin": 13285, "admin1": 12, "Dora": 1019}, "2026-09": {"total": 58645, "manager": 18914, "onsite": 39731, "manager_share": 32.25, "onsite_share": 67.75, "admin": 18094, "admin1": 4, "Dora": 816}, "2026-10": {"total": 47503, "manager": 15313, "onsite": 32190, "manager_share": 32.24, "onsite_share": 67.76, "admin": 14707, "admin1": 6, "Dora": 600}, "2026-11": {"total": 56604, "manager": 19342, "onsite": 37262, "manager_share": 34.17, "onsite_share": 65.83, "admin": 18568, "admin1": 5, "Dora": 769}, "2026-12": {"total": 5012, "manager": 2071, "onsite": 2941, "manager_share": 41.32, "onsite_share": 58.68, "admin": 2015, "admin1": 1, "Dora": 55}};
 
 const DYN=typeof window!=='undefined'&&window.DYNAMIC_DASHBOARD?window.DYNAMIC_DASHBOARD:null;
 
@@ -1099,6 +1099,8 @@ let currentShipBranches = ['台北', '桃園', '新竹', '台南', '大圖'];
 
 let currentDongBranches = ['台北', '桃園', '新竹', '台南', '大圖'];
 
+let currentDongSummaryShowAll = false;
+
 let currentDormantIs6m = false;
 
 
@@ -1243,6 +1245,83 @@ function syncBranchVariables() {
 
 // 6. 東澤分析多區域合併計算函式
 
+function getFullDongClients(data) {
+  if (!data) return [];
+  const regional = Object.values(data.byRegion || {}).flatMap(r => Array.isArray(r?.clients) ? r.clients : []);
+  const source = regional.length ? regional : (data.clients || data.topCustomers || []);
+  const seen = new Set();
+  return source.filter(c => {
+    const key = `${c?.name || ''}\u0000${c?.region || ''}`;
+    if (!c?.name || seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
+
+function dongClientSortValue(c, sortKey, kind='combined') {
+  if (sortKey === 'gm') return c.gm == null ? Number.NEGATIVE_INFINITY : Number(c.gm);
+  if (sortKey === 'qty_pc') return Number(c.shippedUnits?.['個'] ?? c.units?.['個'] ?? 0);
+  if (sortKey === 'qty_sheet') return Number(c.shippedUnits?.['片'] ?? c.units?.['片'] ?? 0);
+  if (sortKey === 'qty') {
+    if (kind === 'material') return Number(c.shippedUnits?.['片'] ?? c.shippedQty ?? c.units?.['片'] ?? c.qty ?? 0);
+    return Number(c.shippedUnits?.['片'] ?? c.units?.['片'] ?? 0) + Number(c.shippedUnits?.['個'] ?? c.units?.['個'] ?? 0);
+  }
+  return Number(c.net || 0);
+}
+
+function sortAndRankDongClients(rows, sortKey='net', kind='combined') {
+  const ranked = (rows || []).map(c => ({...c}));
+  ranked.sort((a, b) => {
+    const diff = dongClientSortValue(b, sortKey, kind) - dongClientSortValue(a, sortKey, kind);
+    return diff || String(a.name || '').localeCompare(String(b.name || ''), 'zh-Hant');
+  });
+  let denseRank = 0;
+  let priorValue;
+  ranked.forEach((c, idx) => {
+    const value = dongClientSortValue(c, sortKey, kind);
+    if (idx === 0 || value !== priorValue) denseRank += 1;
+    c._displayRank = denseRank;
+    priorValue = value;
+  });
+  return ranked;
+}
+
+function dongWeightCoverage(c) {
+  const kg = Number(c?.shippedWeightKg || 0);
+  const matched = Number(c?.matchedWeightSheets || 0);
+  const unmatched = Number(c?.unmatchedWeightSheets || 0);
+  const total = matched + unmatched;
+  const rate = total > 0 ? matched / total * 100 : null;
+  return {kg, matched, unmatched, total, rate};
+}
+
+function renderDongWeightCell(c) {
+  const w = dongWeightCoverage(c);
+  if (w.unmatched > 0 && w.matched <= 0) {
+    return `<span style="font-weight:bold;color:#b45309;white-space:nowrap;">待確認（${fmt(w.total)} 片）</span>`;
+  }
+  if (w.unmatched > 0) {
+    return `<span style="font-weight:bold;color:#0369a1;white-space:nowrap;">已計 ${fmt(Math.round(w.kg))} kg</span><div style="font-size:10px;color:#b45309;white-space:nowrap;">（已計 ${fmt(w.matched)}/${fmt(w.total)} 片）</div>`;
+  }
+  if (w.matched > 0) {
+    return `<span style="font-weight:bold;color:#0369a1;white-space:nowrap;">${fmt(Math.round(w.kg))} kg</span>`;
+  }
+  return '<span style="color:#64748b;">不適用</span><div style="font-size:10px;color:#64748b;">無可計重片數</div>';
+}
+
+function renderDongWeightSummary(scopeLabel, kg, matched, unmatched) {
+  const matchedSheets = Number(matched || 0);
+  const unmatchedSheets = Number(unmatched || 0);
+  const totalSheets = matchedSheets + unmatchedSheets;
+  if (unmatchedSheets > 0 && matchedSheets <= 0) {
+    return `${scopeLabel}重量：<b style="color:#b45309;">待確認（${fmt(totalSheets)} 片）</b>`;
+  }
+  if (unmatchedSheets > 0) {
+    return `${scopeLabel}已計算重量：<b>${fmt(Math.round(Number(kg || 0)))} kg</b>（已計 ${fmt(matchedSheets)}/${fmt(totalSheets)} 片）`;
+  }
+  return `${scopeLabel}重量：<b>${fmt(Math.round(Number(kg || 0)))} kg</b>`;
+}
+
 function getMergedDongData(combData, selectedBranches) {
   if (!combData) return null;
   const branches = (selectedBranches && selectedBranches.length) ? selectedBranches : FIVE_BRANCH_LIST;
@@ -1257,7 +1336,7 @@ function getMergedDongData(combData, selectedBranches) {
       shippedCustomers: combData.shippedCustomers ?? combData.customerCount ?? 0,
       placedOrders: combData.placedOrders ?? combData.orderCount ?? 0,
       placedCustomers: combData.placedCustomers ?? combData.customerCount ?? 0,
-      clients: combData.clients || combData.topCustomers || [],
+      clients: getFullDongClients(combData),
       scopeNote: '五大區合計'
     };
   }
@@ -1274,6 +1353,10 @@ function getMergedDongData(combData, selectedBranches) {
   let matMargin = 0;
   let prodNet = 0;
   let prodMargin = 0;
+  let orderedWeightKg = 0;
+  let shippedWeightKg = 0;
+  let orderedUnmatchedSheets = 0;
+  let shippedUnmatchedSheets = 0;
   let collectedClients = [];
 
   for (const b of branches) {
@@ -1291,6 +1374,10 @@ function getMergedDongData(combData, selectedBranches) {
       matMargin += rd.materialMargin || 0;
       prodNet += rd.productNet || 0;
       prodMargin += rd.productMargin || 0;
+      orderedWeightKg += rd.orderedWeightKg || 0;
+      shippedWeightKg += rd.shippedWeightKg || 0;
+      orderedUnmatchedSheets += rd.orderedUnmatchedSheets || 0;
+      shippedUnmatchedSheets += rd.shippedUnmatchedSheets || 0;
       if (rd.clients) {
         collectedClients.push(...rd.clients);
       }
@@ -1320,6 +1407,10 @@ function getMergedDongData(combData, selectedBranches) {
     shippedNet,
     shippedOrders: orderCount,
     shippedCustomers: distinctCustCount,
+    orderedWeightKg,
+    shippedWeightKg,
+    orderedUnmatchedSheets,
+    shippedUnmatchedSheets,
     materialSummary: {
       net: matNet,
       margin: matMargin,
@@ -2568,8 +2659,8 @@ function updateMonthCompareBarUI(){
         const curSummary = (typeof getSummary === 'function') ? getSummary($('datePicker')?.value || covEnd) : null;
         const curS = curSummary?.s;
         const curP = curSummary?.p;
-        const curRev = curS?.orders?.netShipmentRevenue || curS?.orders?.net || curS?.orders?.revenue || 13766129;
-        const priorRev = curP?.orders?.netShipmentRevenue || curP?.orders?.net || curP?.orders?.revenue || 10513813;
+        const curRev = Number.isFinite(curS?.net) ? curS.net : 0;
+        const priorRev = Number.isFinite(curP?.net) ? curP.net : 0;
         const growthPct = priorRev ? (((curRev - priorRev) / priorRev) * 100).toFixed(2) : '-';
         const growthStr = priorRev ? `${growthPct >= 0 ? '+' : ''}${growthPct}%` : '—';
         noteSpan.innerHTML = `ℹ️ <b>未完整管理月 ERP 出貨進度同期比較（共 ${nDays} 天）：</b><span style="display:inline-block;margin:0 2px;background:#e0f2fe;padding:1px 6px;border-radius:4px;color:#0369a1;font-weight:600;">本期：${bStartStr}～${bEndStr} (出退淨額 ${money(curRev)})</span><span style="display:inline-block;margin:0 2px;background:#f1f5f9;padding:1px 6px;border-radius:4px;color:#475569;font-weight:600;">比較期：${pStartStr}～${pEndStr} (出退淨額 ${money(priorRev)})</span>。出貨進度增減：<b>${growthStr}</b>。<br><span style="color:#b45309;font-size:12px;font-weight:600;">※ 此為月初前 ${nDays} 天 ERP 實際出貨進度同期比較，非全月預測，亦不可取代巧展官方正式營業實績與預算達成率。</span>`;
@@ -2694,13 +2785,13 @@ function render(){
 
 
 
-  if($('statOrdersCoverage')) $('statOrdersCoverage').textContent=(DYN?.sourcesMeta?.orders?.coverageEnd||DYN?.sourcesMeta?.orders?.latest||'2026/11/22').replaceAll('-','/');
+  if($('statOrdersCoverage')) $('statOrdersCoverage').textContent=(DYN?.sourcesMeta?.orders?.coverageEnd||DYN?.sourcesMeta?.orders?.latest||'2026/11/29').replaceAll('-','/');
 
   if($('statOrdersLastTrade')) $('statOrdersLastTrade').textContent=(DYN?.sourcesMeta?.orders?.lastTradingDate||'2026/11/21').replaceAll('-','/');
 
-  if($('statOrdersDate')) $('statOrdersDate').textContent=(DYN?.sourcesMeta?.orders?.latest||'2026/11/22').replaceAll('-','/');
+  if($('statOrdersDate')) $('statOrdersDate').textContent=(DYN?.sourcesMeta?.orders?.latest||'2026/11/29').replaceAll('-','/');
 
-  if($('statSignDate')) $('statSignDate').textContent=(DYN?.sourcesMeta?.signoff?.latest||'2026/11/22').replaceAll('-','/');
+  if($('statSignDate')) $('statSignDate').textContent=(DYN?.sourcesMeta?.signoff?.latest||'2026/11/29').replaceAll('-','/');
 
   if($('statActualDate')) $('statActualDate').textContent=(DYN?.sourcesMeta?.actual?.latest||'2026-10')+'（正式月報）';
 
@@ -2736,7 +2827,7 @@ function render(){
 
       `${tag('狀態','orange')}<strong>目前尚無最新未完整管理月資料</strong>`,
 
-      `${tag('期間說明','blue')}<strong>最新完整管理月為 10 月（2026/09/26～2026/10/25），已完整結束結月</strong>`,
+      `${tag('期間說明','blue')}<strong>最新完整管理月為 11 月（2026/10/26～2026/11/25），ERP 已完整結月</strong>`,
 
       `${tag('資料涵蓋','purple')}<strong>訂單資料涵蓋至 ${covEndStr}（最後訂單日期 ${lastTradeStr}）</strong>`,
 
@@ -3594,9 +3685,20 @@ function render(){
           const priorWo = mergedPrior.summary.completedUnshippedWorkOrders || 0;
           const priorOrd = mergedPrior.summary.orders || 0;
           const priorAmt = mergedPrior.summary.completedUnshippedAmt || 0;
-          shipCalloutHtml = `<div class="warn" style="margin-top:8px;background:#f0f9ff;border:1px solid #bae6fd;color:#0369a1;font-size:12px;line-height:1.7;"><b>ℹ️ 未完整管理月存量提示：</b>${esc(key)} 管理月尚未完整，資料統計至 ${esc(snapshotDate)}。較前期（${priorSnap} 期末 ${fmt(priorWo)} 工單／${fmt(priorOrd)} 訂單／${money(priorAmt)}），${shipRegionNote}完工未出貨${diffWoTxt}、${diffOrdTxt}、${diffAmtTxt}。因本期天數未達完整月，存量增減僅反映兩時點快照淨差，不呈現月增率（MoM %），亦不描述為已出貨消化。<br><span style="margin-top:4px;display:inline-block;color:#0c4a6e;">前期採先前 ERP 匯出資料重建並保存的歷史基準；本期採 11/22 最新完整 ERP。兩期資料版本不同，差額可能包含歷史補登或作廢影響，不宜直接視為純粹的營運改善。</span></div>`;
+          shipCalloutHtml = `<div class="warn" style="margin-top:8px;background:#f0f9ff;border:1px solid #bae6fd;color:#0369a1;font-size:12px;line-height:1.7;"><b>ℹ️ 未完整管理月存量提示：</b>${esc(key)} 管理月尚未完整，資料統計至 ${esc(snapshotDate)}。較前期（${priorSnap} 期末 ${fmt(priorWo)} 工單／${fmt(priorOrd)} 訂單／${money(priorAmt)}），${shipRegionNote}完工未出貨${diffWoTxt}、${diffOrdTxt}、${diffAmtTxt}。因本期天數未達完整月，存量增減僅反映兩時點快照淨差，不呈現月增率（MoM %），亦不描述為已出貨消化。<br><span style="margin-top:4px;display:inline-block;color:#0c4a6e;">前期採先前 ERP 匯出資料重建並保存的歷史基準；本期採 11/29 最新完整 ERP。兩期資料版本不同，差額可能包含歷史補登或作廢影響，不宜直接視為純粹的營運改善。</span></div>`;
         }
       }
+    }
+
+    if (mode === 'day' && shipSource?.versionComparison) {
+      const vc = shipSource.versionComparison;
+      const accepted = vc.acceptedSnapshot || {};
+      const latestErp = vc.latestErpRecalculation || {};
+      shipCalloutHtml += `<div class="warn" style="margin-top:8px;background:#fff7ed;border:1px solid #fdba74;color:#9a3412;font-size:12px;line-height:1.7;">
+        <b>ERP 版本差異：</b>本頁主卡保留已驗收歷史快照 <b>${fmt(accepted.orders || 0)} 訂單（${fmt(accepted.completedUnshippedWorkOrders || 0)} 工單）／${money(accepted.completedUnshippedAmt || 0)}</b>；
+        以 11/29 最新完整 ERP 回算同日為 <b>${fmt(latestErp.orders || 0)} 訂單（${fmt(latestErp.completedUnshippedWorkOrders || 0)} 工單）／${money(latestErp.completedUnshippedAmt || 0)}</b>。<br>
+        <span style="font-size:11px;">${esc(vc.limitation || '')}</span>
+      </div>`;
     }
 
     const hasActualWeekSnapshot = (mode === 'week' && Boolean(window.UNSHIPPED_DRILLDOWN?.week?.[key]));
@@ -3668,7 +3770,7 @@ ${shipCalloutHtml}`;
 
   let insight=`${modeText}現場簽核占比 <b>${signOnsiteShare.toFixed(2)}%</b>，副理帳號占比 <b>${signManagerShare.toFixed(2)}%</b>。${weekendSignNote}`;
 
-  let updateCutoff = DYN?.sourcesMeta?.signoff?.latest ? fmtDate(DYN.sourcesMeta.signoff.latest).slice(5) : ((typeof LATEST !== 'undefined' && LATEST) ? fmtDate(LATEST).slice(5) : '11/22');
+  let updateCutoff = DYN?.sourcesMeta?.signoff?.latest ? fmtDate(DYN.sourcesMeta.signoff.latest).slice(5) : ((typeof LATEST !== 'undefined' && LATEST) ? fmtDate(LATEST).slice(5) : '11/29');
 
   const signoffTableNote = (mode === 'day' || mode === 'week') 
     ? `<div style="margin-top:14px;padding:8px 12px;background:#f8fafc;border-left:3px solid #6366f1;font-size:12px;color:#475569;">
@@ -3845,6 +3947,12 @@ ${shipCalloutHtml}`;
     const activeShippedQty = mergedDong?.shippedUnits?.['片'] ?? (dz?.shippedUnits?.['片'] ?? 0);
 
     const activeShippedNet = mergedDong?.shippedNet ?? (mergedDong?.totalNet ?? (dz?.shippedNet ?? 0));
+    const activeOrderedWeight = mergedDong?.orderedWeightKg ?? 0;
+    const activeShippedWeight = mergedDong?.shippedWeightKg ?? 0;
+    const activeOrderedMatched = mergedDong?.orderedMatchedSheets ?? 0;
+    const activeShippedMatched = mergedDong?.shippedMatchedSheets ?? 0;
+    const activeOrderedUnmatched = mergedDong?.orderedUnmatchedSheets ?? 0;
+    const activeShippedUnmatched = mergedDong?.shippedUnmatchedSheets ?? 0;
 
 
 
@@ -3864,9 +3972,18 @@ ${shipCalloutHtml}`;
 
 
 
-    const clientSource = (isFiltered && mergedDong?.clients) ? mergedDong.clients : (curComb?.topCustomers || curComb?.clients || dz.customersDetail || []);
+    const clientSource = sortAndRankDongClients(
+      (isFiltered && mergedDong?.clients) ? mergedDong.clients : (getFullDongClients(curComb).length ? getFullDongClients(curComb) : (dz.customersDetail || [])),
+      'net',
+      'combined'
+    );
 
-    let dzCustRows = (clientSource || []).slice(0, 10).map((c, idx) => {
+    const visibleSummaryClients = currentDongSummaryShowAll ? clientSource : clientSource.slice(0, 15);
+    const summaryWeightKg = clientSource.reduce((sum, c) => sum + Number(c.shippedWeightKg || 0), 0);
+    const summaryMatchedSheets = clientSource.reduce((sum, c) => sum + Number(c.matchedWeightSheets || 0), 0);
+    const summaryUnmatchedSheets = clientSource.reduce((sum, c) => sum + Number(c.unmatchedWeightSheets || 0), 0);
+
+    let dzCustRows = visibleSummaryClients.map(c => {
 
       let cUnits = c.unit_str || (c.units?.['片'] ? `${fmt(c.units['片'])} 片` : '-');
 
@@ -3874,7 +3991,7 @@ ${shipCalloutHtml}`;
 
       const branchBadge = c.region ? `<span class="badge" style="background:#e0e7ff;color:#4338ca;font-size:10px;padding:1px 5px;border-radius:3px;margin-left:4px;">${esc(c.region)}</span>` : '';
 
-      return `<tr><td>${idx+1}. ${esc(c.name)}${branchBadge}</td><td class="num">${fmt(c.net)}</td><td class="num hide-mobile">${fmt(c.margin)}</td><td class="num" ${gmClass}>${c.gm!=null?c.gm.toFixed(2)+'%':'不適用'}</td><td class="num">${cUnits}</td></tr>`;
+      return `<tr><td>${c._displayRank}. ${esc(c.name)}${branchBadge}</td><td class="num">${fmt(c.net)}</td><td class="num hide-mobile">${fmt(c.margin)}</td><td class="num" ${gmClass}>${c.gm!=null?c.gm.toFixed(2)+'%':'不適用'}</td><td class="num">${cUnits}</td><td class="num">${renderDongWeightCell(c)}</td></tr>`;
 
     }).join('');
 
@@ -3897,6 +4014,10 @@ ${shipCalloutHtml}`;
 
         <div class="kpi"><small>${dongOrdLabel}</small><b class="purple">${dzOrdUnits}</b><div class="note">已出貨履約：${dzShpUnits}（${wan(activeShippedNet)}）</div></div>
 
+        <div class="kpi"><small>${activeOrderedUnmatched?'訂購已計算重量':'訂購重量'}</small><b class="purple">${activeOrderedUnmatched&&activeOrderedMatched<=0?'待確認':fmt(Math.round(activeOrderedWeight))+' kg'}</b><div class="note">${activeOrderedUnmatched?(activeOrderedMatched>0?`已計 ${fmt(activeOrderedMatched)}/${fmt(activeOrderedMatched+activeOrderedUnmatched)} 片`:`${fmt(activeOrderedUnmatched)} 片待確認`):'全部片數已匹配'}</div></div>
+
+        <div class="kpi"><small>${activeShippedUnmatched?'出貨已計算重量':'出貨重量'}</small><b class="blue">${activeShippedUnmatched&&activeShippedMatched<=0?'待確認':fmt(Math.round(activeShippedWeight))+' kg'}</b><div class="note">${activeShippedUnmatched?(activeShippedMatched>0?`已計 ${fmt(activeShippedMatched)}/${fmt(activeShippedMatched+activeShippedUnmatched)} 片`:`${fmt(activeShippedUnmatched)} 片待確認`):'全部片數已匹配'}</div></div>
+
         <div class="kpi"><small>${dongShipLabel}</small><b class="blue">${wan(activeNet)}</b><div class="note">出貨客戶 ${activeShippedCustCount} 戶、出貨訂單 ${activeShippedOrderCount} 單</div></div>
 
         <div class="kpi"><small>${dongMarginLabel}</small><b class="green">${wan(activeMargin)}</b></div>
@@ -3905,9 +4026,9 @@ ${shipCalloutHtml}`;
 
       </div>
 
-      <div class="callout"><b>新版整合口徑：</b>全面依明細「中類」欄位為「東澤、東澤特規、東澤特規+」直接納入，取消舊版指定客戶白名單、黑名單及特定業務分區限制。全面納入全公司東澤交易（含桃H，排除分公司），全面納入各區現銷；省區與桃H歸入桃園；大圖獨立為第 5 區。依「訂購單別」區分為物料（物料訂購單）與製品（製品訂購單）。數量單位「片」與「個」分開統計，已出貨僅採計實際出貨日 &le; 查詢截止日。同一客戶若同時購買物料與製品已合併計算並重新推算毛利率。東澤訂購需求依訂購日期彙總；實際出貨營收、出貨毛利及出貨片數嚴格依實際出貨日期統計（恪遵查詢截止日），兩者口徑獨立，不互相混充。</div>
+      <div class="callout"><b>新版整合口徑：</b>全面依明細「中類」欄位為「東澤、東澤特規、東澤特規+」直接納入，取消舊版指定客戶白名單、黑名單及特定業務分區限制。全面納入全公司東澤交易（含桃H，排除分公司），全面納入各區現銷；省區與桃H歸入桃園；大圖獨立為第 5 區。依「訂購單別」區分為物料（物料訂購單）與製品（製品訂購單）。產品註記「寄倉出庫」為零金額庫存移轉，已自東澤片數、重量與客戶明細排除；正常寄倉入庫及一般出貨保留。重量僅對《規格表》可可靠對應之壓克力板材計算；寬度與長度依規格表，厚度使用 ERP 原始品名標示值，密度 1.19，未匹配片數另行揭露。東澤訂購需求依訂購日期彙總；實際出貨營收、出貨毛利、片數與重量依實際出貨日期統計。</div>
 
-      ${dzCustRows?`<table><thead><tr><th>東澤客戶（${scopeName}）</th><th class="num">出貨營收</th><th class="num hide-mobile">出貨毛利</th><th class="num">毛利率</th><th class="num">出貨數量</th></tr></thead><tbody>${dzCustRows}</tbody></table><div class="note" style="margin-top:8px;">顯示前 10 大東澤整合客戶（本期【${scopeName}】出貨客戶共 ${activeShippedCustCount} 戶）。點擊下方「查看改善方式」可展開完整客戶排行榜、五大區域結構及出貨追蹤。</div>`:''}
+      ${dzCustRows?`<table><thead><tr><th>東澤客戶（${scopeName}）</th><th class="num">出貨營收</th><th class="num hide-mobile">出貨毛利</th><th class="num">毛利率</th><th class="num">出貨數量</th><th class="num">出貨重量（kg）</th></tr></thead><tbody>${dzCustRows}</tbody></table><div class="note dong-summary-ranking-status" style="margin-top:8px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;"><span>目前顯示 <b>${visibleSummaryClients.length}</b> 戶／符合條件共 <b>${clientSource.length}</b> 戶。客戶${summaryUnmatchedSheets?'已計算':'出貨'}重量合計 <b>${fmt(Math.round(summaryWeightKg))} kg</b>${summaryUnmatchedSheets?`（已計 ${fmt(summaryMatchedSheets)}/${fmt(summaryMatchedSheets+summaryUnmatchedSheets)} 片）。`:'，規格匹配 100.0%。'}</span>${clientSource.length>15?`<button type="button" data-dong-summary-expand="${currentDongSummaryShowAll?'collapse':'all'}" class="improve-btn" style="padding:4px 10px;font-size:11px;">${currentDongSummaryShowAll?'收合為前 15 戶':'顯示全部客戶'}</button>`:''}</div>`:''}
 
     `;
 
@@ -6451,7 +6572,7 @@ function getDongDecision(summaryObj){
  };
 }
 
-function renderDongDrilldownHtml(mode, drillMonth, cutoffDate, filterRegion='全部', activeTab='combined', sortKey='net', searchKey=''){
+function renderDongDrilldownHtml(mode, drillMonth, cutoffDate, filterRegion='全部', activeTab='combined', sortKey='net', searchKey='', showAllClients=false){
  const annual=(mode==='ytd');
  const scopeName=annual?'2026 YTD':(mode==='week'?`${drillMonth} 週`:(mode==='day'?`${drillMonth} 日`:`${drillMonth} 管理月`));
  const dzSource=(typeof DONG_DRILLDOWN!=='undefined'?DONG_DRILLDOWN:(typeof window!=='undefined'?window.DONG_DRILLDOWN:null))||{};
@@ -6475,6 +6596,7 @@ function renderDongDrilldownHtml(mode, drillMonth, cutoffDate, filterRegion='全
       <div style="font-size:12px;color:#64748b;">東澤${titlePrefix}訂購需求</div>
       <div style="font-size:22px;font-weight:bold;color:#153e72;margin:4px 0;">${fmt(targetObj.placedQty ?? targetObj.totalQty ?? (targetObj.units?.['片'] ?? 0))} <span style="font-size:14px;">片</span></div>
       <div style="font-size:11px;color:#64748b;">明細 ${fmt(targetObj.lineCount ?? 0)} 筆｜訂單 ${fmt(targetObj.orderCount ?? 0)} 單</div>
+      <div style="font-size:11px;color:#64748b;">${renderDongWeightSummary('訂購',targetObj.orderedWeightKg,targetObj.orderedMatchedSheets,targetObj.orderedUnmatchedSheets)}</div>
     </div>
     <div class="kpi-card" style="background:#f8fafc;border:1px solid #e2e8f0;padding:12px 14px;border-radius:8px;">
       <div style="font-size:12px;color:#64748b;">東澤${titlePrefix}出貨營收</div>
@@ -6490,6 +6612,7 @@ function renderDongDrilldownHtml(mode, drillMonth, cutoffDate, filterRegion='全
       <div style="font-size:12px;color:#64748b;">出貨進度（至 ${esc(cutoffDate)}）</div>
       <div style="font-size:22px;font-weight:bold;color:#0284c7;margin:4px 0;">已出 ${fmt(targetObj.shippedUnits?.['片'] ?? (targetObj.shippedQty ?? 0))} <span style="font-size:14px;">片</span></div>
       <div style="font-size:11px;color:#64748b;">出貨金額 ${money(targetObj.shippedNet ?? (targetObj.totalNet ?? 0))}｜待出貨 ${targetObj.unshippedOrders ? targetObj.unshippedOrders.length : 0} 單</div>
+      <div style="font-size:11px;color:#64748b;">${renderDongWeightSummary('出貨',targetObj.shippedWeightKg,targetObj.shippedMatchedSheets,targetObj.shippedUnmatchedSheets)}</div>
     </div>
   </div>
  `;
@@ -6523,34 +6646,25 @@ function renderDongDrilldownHtml(mode, drillMonth, cutoffDate, filterRegion='全
   if(!curComb){
    tabContentHtml='<div class="warn">目前期間尚無東澤整合分析資料。</div>';
   } else {
-   let filteredClients=[...(curComb.topCustomers || curComb.clients || [])];
+   let filteredClients=getFullDongClients(curComb).map(c=>({...c}));
    if(filterRegion!=='全部'){
     filteredClients=filteredClients.filter(c=>c.region===filterRegion);
    }
    if(searchKey){
     filteredClients=filteredClients.filter(c=>c.name.toLowerCase().includes(searchKey));
    }
-   if(sortKey==='net'){
-    filteredClients.sort((a,b)=>b.net-a.net);
-   }else if(sortKey==='gm'){
-    filteredClients.sort((a,b)=>{
-     const ga=a.gm!=null?a.gm:-999;
-     const gb=b.gm!=null?b.gm:-999;
-     return gb-ga;
-    });
-   }else if(sortKey==='qty'){
-    filteredClients.sort((a,b)=>{
-     const qa=(a.units?.['片']||0)+(a.units?.['個']||0)+(a.qty||0);
-     const qb=(b.units?.['片']||0)+(b.units?.['個']||0)+(b.qty||0);
-     return qb-qa;
-    });
-   }
+   filteredClients=sortAndRankDongClients(filteredClients,sortKey,'combined');
+   const matchingClientCount=filteredClients.length;
+   const matchingWeightKg=filteredClients.reduce((sum,c)=>sum+Number(c.shippedWeightKg||0),0);
+   const matchingMatchedSheets=filteredClients.reduce((sum,c)=>sum+Number(c.matchedWeightSheets||0),0);
+   const matchingUnmatchedSheets=filteredClients.reduce((sum,c)=>sum+Number(c.unmatchedWeightSheets||0),0);
+   const visibleClients=showAllClients?filteredClients:filteredClients.slice(0,15);
 
    const regOptions=['全部','台北','桃園','新竹','台南','大圖'].map(r=>{
     return `<option value="${r}" ${filterRegion===r?'selected':''}>${r}</option>`;
    }).join('');
 
-   const clientRows=filteredClients.map(c=>{
+   const clientRows=visibleClients.map(c=>{
     const gmBadge=(c.gm===null)?'<span class="badge" style="background:#f1f5f9;color:#64748b;padding:2px 6px;border-radius:4px;font-size:11px;">不適用</span>':`<span style="font-weight:bold;color:${c.gm<12?'#ea580c':'#16a34a'}">${c.gm.toFixed(2)}%</span>`;
 
     const matInfo = c.matNet > 0 ? `物料 ${money(c.matNet)}` : '';
@@ -6562,7 +6676,7 @@ function renderDongDrilldownHtml(mode, drillMonth, cutoffDate, filterRegion='全
 
     return `
      <tr>
-       <td style="font-weight:bold;color:#64748b;">${c.rank}</td>
+       <td style="font-weight:bold;color:#64748b;">${c._displayRank}</td>
        <td><b>${esc(c.name)}</b></td>
        <td><span class="badge" style="background:#e0e7ff;color:#4338ca;padding:2px 6px;border-radius:4px;font-size:11px;">${esc(c.region)}</span></td>
        <td class="hide-mobile">${esc(c.salesPerson)}</td>
@@ -6574,6 +6688,7 @@ function renderDongDrilldownHtml(mode, drillMonth, cutoffDate, filterRegion='全
        <td class="num hide-mobile">${money(c.margin)}</td>
        <td class="num">${gmBadge}</td>
        <td class="num" style="font-weight:bold;color:#0369a1;">${esc(unitDisplay)}</td>
+       <td class="num">${renderDongWeightCell(c)}</td>
        <td class="num hide-mobile" style="font-size:11px;color:#64748b;">${c.orderCount} 單／${c.lineCount} 筆</td>
      </tr>
     `;
@@ -6626,16 +6741,18 @@ function renderDongDrilldownHtml(mode, drillMonth, cutoffDate, filterRegion='全
              <th class="num hide-mobile">毛利額</th>
              <th class="num">毛利率</th>
              <th class="num">數量（片／個）</th>
+              <th class="num">出貨重量（kg）</th>
              <th class="num hide-mobile">訂單／筆數</th>
            </tr>
          </thead>
          <tbody>
-           ${clientRows||'<tr><td colspan="10" style="text-align:center;color:#64748b;padding:16px;">查無符合篩選條件的客戶。</td></tr>'}
+           ${clientRows||'<tr><td colspan="11" style="text-align:center;color:#64748b;padding:16px;">查無符合篩選條件的客戶。</td></tr>'}
          </tbody>
        </table>
      </div>
-     <div style="font-size:11px;color:#64748b;margin-top:8px;">
-       共顯示 <b>${filteredClients.length}</b> 戶客戶（全部 <b>${curComb.customerCount || filteredClients.length}</b> 戶）。同額採並列排名；淨額為 0 者毛利率標示為「不適用」。
+      <div class="dong-ranking-status" style="font-size:11px;color:#64748b;margin-top:8px;">
+        <span>目前顯示 <b>${visibleClients.length}</b> 戶／符合條件共 <b>${matchingClientCount}</b> 戶。符合條件客戶${matchingUnmatchedSheets?'已計算':'出貨'}重量合計 <b>${fmt(Math.round(matchingWeightKg))} kg</b>${matchingUnmatchedSheets?`（已計 ${fmt(matchingMatchedSheets)}/${fmt(matchingMatchedSheets+matchingUnmatchedSheets)} 片）。`:'，規格匹配 100.0%。'}同額採並列排名；淨額為 0 者毛利率標示為「不適用」。</span>
+        ${matchingClientCount>15?`<button type="button" data-dong-expand="${showAllClients?'collapse':'all'}" class="improve-btn" style="margin-left:8px;padding:4px 10px;font-size:11px;">${showAllClients?'收合為前 15 戶':'顯示全部客戶'}</button>`:''}
      </div>
    `;
   }
@@ -6719,7 +6836,7 @@ function renderDongDrilldownHtml(mode, drillMonth, cutoffDate, filterRegion='全
          </tfoot>
        </table>
      </div>
-     <div style="font-size:11px;color:#64748b;margin-top:8px;">
+      <div class="dong-ranking-status" style="font-size:11px;color:#64748b;margin-top:8px;">
        備註：合計列「同批履約率」係追蹤當期下單明細截至基準日之同批累積履行率；各分區目前未提供獨立分區同批追蹤數值，故標示為「－」，不以當期出貨量除以訂購量替代。
      </div>
    `;
@@ -6808,7 +6925,7 @@ function renderDongDrilldownHtml(mode, drillMonth, cutoffDate, filterRegion='全
   if(!cur){
    tabContentHtml='<div class="warn">目前期間尚無東澤物料客戶分析資料。</div>';
   } else {
-   let filteredClients=[...(cur.topCustomers || cur.clients || [])];
+   let filteredClients=getFullDongClients(cur).map(c=>({...c}));
    if(filterRegion!=='全部'){
     filteredClients=filteredClients.filter(c=>c.region===filterRegion);
    }
@@ -6816,27 +6933,18 @@ function renderDongDrilldownHtml(mode, drillMonth, cutoffDate, filterRegion='全
     filteredClients=filteredClients.filter(c=>c.name.toLowerCase().includes(searchKey));
    }
 
-   if(sortKey==='net'){
-    filteredClients.sort((a,b)=>b.net-a.net);
-   }else if(sortKey==='gm'){
-    filteredClients.sort((a,b)=>{
-     const ga=a.gm!=null?a.gm:-999;
-     const gb=b.gm!=null?b.gm:-999;
-     return gb-ga;
-    });
-   }else if(sortKey==='qty'){
-    filteredClients.sort((a,b)=>{
-     const qa=a.qty!=null?a.qty:(a.units?.['片']||0);
-     const qb=b.qty!=null?b.qty:(b.units?.['片']||0);
-     return qb-qa;
-    });
-   }
+   filteredClients=sortAndRankDongClients(filteredClients,sortKey,'material');
+   const matchingClientCount=filteredClients.length;
+   const matchingWeightKg=filteredClients.reduce((sum,c)=>sum+Number(c.shippedWeightKg||0),0);
+   const matchingMatchedSheets=filteredClients.reduce((sum,c)=>sum+Number(c.matchedWeightSheets||0),0);
+   const matchingUnmatchedSheets=filteredClients.reduce((sum,c)=>sum+Number(c.unmatchedWeightSheets||0),0);
+   const visibleClients=showAllClients?filteredClients:filteredClients.slice(0,15);
 
    const regOptions=['全部','A區','C區','D區','G區','J區','中I','省區','桃園','台北','新竹','台南','大圖'].map(r=>{
     return `<option value="${r}" ${filterRegion===r?'selected':''}>${r}</option>`;
    }).join('');
 
-   const clientRows=filteredClients.map(c=>{
+   const clientRows=visibleClients.map(c=>{
     const gmBadge=(c.gm===null)?'<span class="badge" style="background:#f1f5f9;color:#64748b;padding:2px 6px;border-radius:4px;font-size:11px;">不適用</span>':`<span style="font-weight:bold;color:${c.gm<12?'#ea580c':'#16a34a'}">${c.gm.toFixed(2)}%</span>`;
 
     const topCatStr=Object.entries(c.catBreakdown||c.categories||{}).map(([cat,val])=>`${cat}: ${money(val)}`).join(', ');
@@ -6846,7 +6954,7 @@ function renderDongDrilldownHtml(mode, drillMonth, cutoffDate, filterRegion='全
 
     return `
      <tr>
-       <td style="font-weight:bold;color:#64748b;">${c.rank}</td>
+       <td style="font-weight:bold;color:#64748b;">${c._displayRank}</td>
        <td><b>${esc(c.name)}</b></td>
        <td><span class="badge" style="background:#e0e7ff;color:#4338ca;padding:2px 6px;border-radius:4px;font-size:11px;">${esc(c.region)}</span></td>
        <td class="hide-mobile">${esc(c.salesPerson)}</td>
@@ -6854,6 +6962,7 @@ function renderDongDrilldownHtml(mode, drillMonth, cutoffDate, filterRegion='全
        <td class="num">${sharePct}%</td>
        <td class="num">${unitDisplay}</td>
        <td class="num">${shippedDisplay}</td>
+       <td class="num">${renderDongWeightCell(c)}</td>
        <td class="num hide-mobile">${money(c.margin)}</td>
        <td class="num">${gmBadge}</td>
        <td class="hide-mobile" style="font-size:11px;color:#64748b;">${esc(topCatStr||'-')}</td>
@@ -6889,18 +6998,20 @@ function renderDongDrilldownHtml(mode, drillMonth, cutoffDate, filterRegion='全
              <th class="num">佔比</th>
              <th class="num">訂購數量</th>
              <th class="num">已出貨數量</th>
+              <th class="num">出貨重量（kg）</th>
              <th class="num hide-mobile">毛利額</th>
              <th class="num">毛利率</th>
              <th class="hide-mobile">主力中類</th>
            </tr>
          </thead>
          <tbody>
-           ${clientRows||'<tr><td colspan="11" style="text-align:center;color:#64748b;padding:16px;">查無符合篩選條件的客戶。</td></tr>'}
+            ${clientRows||'<tr><td colspan="12" style="text-align:center;color:#64748b;padding:16px;">查無符合篩選條件的客戶。</td></tr>'}
          </tbody>
        </table>
      </div>
      <div style="font-size:11px;color:#64748b;margin-top:8px;">
-       共顯示 <b>${filteredClients.length}</b> 戶客戶（全部 <b>${cur.customerCount || filteredClients.length}</b> 戶）。同額採並列排名；淨額為 0 者（如模冠）毛利率依定案規格標示為「不適用」。
+        <span>目前顯示 <b>${visibleClients.length}</b> 戶／符合條件共 <b>${matchingClientCount}</b> 戶。符合條件客戶${matchingUnmatchedSheets?'已計算':'出貨'}重量合計 <b>${fmt(Math.round(matchingWeightKg))} kg</b>${matchingUnmatchedSheets?`（已計 ${fmt(matchingMatchedSheets)}/${fmt(matchingMatchedSheets+matchingUnmatchedSheets)} 片）。`:'，規格匹配 100.0%。'}同額採並列排名；淨額為 0 者（如模冠）毛利率依定案規格標示為「不適用」。</span>
+        ${matchingClientCount>15?`<button type="button" data-dong-expand="${showAllClients?'collapse':'all'}" class="improve-btn" style="margin-left:8px;padding:4px 10px;font-size:11px;">${showAllClients?'收合為前 15 戶':'顯示全部客戶'}</button>`:''}
      </div>
    `;
   }
@@ -7026,7 +7137,7 @@ function getDongProductDecision(summaryObj){
  };
 }
 
-function renderDongProductHtml(mode, drillMonth, cutoffDate, filterRegion='全部', activeTab='overview', sortKey='net', searchKey=''){
+function renderDongProductHtml(mode, drillMonth, cutoffDate, filterRegion='全部', activeTab='overview', sortKey='net', searchKey='', showAllClients=false){
  const annual=(mode==='ytd');
  const scopeName=annual?'2026 YTD':(mode==='week'?`${drillMonth} 週`:`${drillMonth} 管理月`);
  const dpSource=(typeof DONG_PRODUCT_DRILLDOWN!=='undefined'?DONG_PRODUCT_DRILLDOWN:(typeof window!=='undefined'?window.DONG_PRODUCT_DRILLDOWN:null))||{};
@@ -7052,6 +7163,7 @@ function renderDongProductHtml(mode, drillMonth, cutoffDate, filterRegion='全�
       <div style="font-size:12px;color:#64748b;">製品訂購數量（片/個嚴格分開）</div>
       <div style="font-size:20px;font-weight:bold;color:#153e72;margin:4px 0;">${fmt(sheets)} <span style="font-size:13px;">片</span> ＋ ${fmt(pcs)} <span style="font-size:13px;">個</span></div>
       <div style="font-size:11px;color:#64748b;">明細 ${fmt(cur.lineCount || 0)} 筆｜訂單 ${fmt(cur.orderCount || 0)} 單</div>
+      <div style="font-size:11px;color:#64748b;">${renderDongWeightSummary('訂購',cur.orderedWeightKg,cur.orderedMatchedSheets,cur.orderedUnmatchedSheets)}</div>
     </div>
     <div class="kpi-card" style="background:#f8fafc;border:1px solid #e2e8f0;padding:12px 14px;border-radius:8px;">
       <div style="font-size:12px;color:#64748b;">製品追蹤範圍淨額</div>
@@ -7067,6 +7179,7 @@ function renderDongProductHtml(mode, drillMonth, cutoffDate, filterRegion='全�
       <div style="font-size:12px;color:#64748b;">出貨進度（至 ${esc(cutoffDate)}）</div>
       <div style="font-size:20px;font-weight:bold;color:#0284c7;margin:4px 0;">已出 ${fmt(shippedSheets)} 片 ＋ ${fmt(shippedPcs)} 個</div>
       <div style="font-size:11px;color:#64748b;">出貨金額 ${money(shippedNet)}｜待出貨 ${unshippedCount} 單</div>
+      <div style="font-size:11px;color:#64748b;">${renderDongWeightSummary('出貨',cur.shippedWeightKg,cur.shippedMatchedSheets,cur.shippedUnmatchedSheets)}</div>
     </div>
   </div>
  `;
@@ -7262,7 +7375,7 @@ function renderDongProductHtml(mode, drillMonth, cutoffDate, filterRegion='全�
   const allRegions=['全部','A區','C區','D區','G區','J區','中I','省區','桃園','台北','新竹','台南','大圖'];
   const regOptions=allRegions.map(r=>`<option value="${r}" ${filterRegion===r?'selected':''}>${r}</option>`).join('');
 
-  let filteredClients=[...(cur.topCustomers || cur.clients || [])];
+  let filteredClients=getFullDongClients(cur).map(c=>({...c}));
   if(filterRegion&&filterRegion!=='全部'){
    filteredClients=filteredClients.filter(c=>c.region===filterRegion);
   }
@@ -7270,22 +7383,14 @@ function renderDongProductHtml(mode, drillMonth, cutoffDate, filterRegion='全�
    filteredClients=filteredClients.filter(c=>c.name.toLowerCase().includes(searchKey));
   }
 
-  if(sortKey==='gm'){
-   filteredClients.sort((a,b)=>{
-    if(a.gm==null&&b.gm==null)return 0;
-    if(a.gm==null)return 1;
-    if(b.gm==null)return -1;
-    return b.gm-a.gm||b.net-a.net;
-   });
-  }else if(sortKey==='qty_sheet'){
-   filteredClients.sort((a,b)=>((b.units?.['片']||0)-(a.units?.['片']||0))||b.net-a.net);
-  }else if(sortKey==='qty_pc'){
-   filteredClients.sort((a,b)=>((b.units?.['個']||0)-(a.units?.['個']||0))||b.net-a.net);
-  }else{
-   filteredClients.sort((a,b)=>b.net-a.net||a.name.localeCompare(b.name,'zh-Hant'));
-  }
+  filteredClients=sortAndRankDongClients(filteredClients,sortKey,'product');
+  const matchingClientCount=filteredClients.length;
+  const matchingWeightKg=filteredClients.reduce((sum,c)=>sum+Number(c.shippedWeightKg||0),0);
+  const matchingMatchedSheets=filteredClients.reduce((sum,c)=>sum+Number(c.matchedWeightSheets||0),0);
+  const matchingUnmatchedSheets=filteredClients.reduce((sum,c)=>sum+Number(c.unmatchedWeightSheets||0),0);
+  const visibleClients=showAllClients?filteredClients:filteredClients.slice(0,15);
 
-  const clientRows=filteredClients.map(c=>{
+  const clientRows=visibleClients.map(c=>{
    const catLabels=Object.entries(c.categories || c.catBreakdown || {}).map(([cat,amt])=>`${cat}: ${money(amt)}`).join('、');
    const sheetStr=c.units?.['片']?fmt(c.units['片'])+' 片':'-';
    const pcStr=c.units?.['個']?fmt(c.units['個'])+' 個':'-';
@@ -7294,7 +7399,7 @@ function renderDongProductHtml(mode, drillMonth, cutoffDate, filterRegion='全�
 
    return `
     <tr>
-      <td style="font-weight:bold;color:#64748b;">${c.rank}</td>
+      <td style="font-weight:bold;color:#64748b;">${c._displayRank}</td>
       <td><b>${esc(c.name)}</b></td>
       <td><span class="badge" style="background:#e0e7ff;color:#4338ca;padding:2px 6px;border-radius:4px;font-size:11px;">${esc(c.region)}</span></td>
       <td class="hide-mobile">${esc(c.salesPerson)}</td>
@@ -7303,6 +7408,7 @@ function renderDongProductHtml(mode, drillMonth, cutoffDate, filterRegion='全�
       <td class="num">${sheetStr}</td>
       <td class="num">${pcStr}</td>
       <td class="num">${shipStatus||'-'}</td>
+      <td class="num">${renderDongWeightCell(c)}</td>
       <td class="num hide-mobile">${money(c.margin)}</td>
       <td class="num"><b style="color:${c.gm!=null?(c.gm<15?'#dc2626':'#16805a'):'#64748b'};">${c.gm!=null?c.gm.toFixed(2)+'%':'不適用'}</b></td>
       <td class="hide-mobile" style="font-size:11px;color:#64748b;" title="${esc(catLabels)}">${esc(catLabels.length>22?catLabels.slice(0,22)+'...':catLabels||'-')}</td>
@@ -7340,18 +7446,20 @@ function renderDongProductHtml(mode, drillMonth, cutoffDate, filterRegion='全�
             <th class="num">訂購片數</th>
             <th class="num">訂購個數</th>
             <th class="num">已出貨進度</th>
+            <th class="num">出貨重量（kg）</th>
             <th class="num hide-mobile">毛利</th>
             <th class="num">毛利率</th>
             <th class="hide-mobile">中類分佈</th>
           </tr>
         </thead>
         <tbody>
-          ${clientRows||'<tr><td colspan="12" style="text-align:center;color:#64748b;padding:16px;">查無符合篩選條件的客戶。</td></tr>'}
+          ${clientRows||'<tr><td colspan="13" style="text-align:center;color:#64748b;padding:16px;">查無符合篩選條件的客戶。</td></tr>'}
         </tbody>
       </table>
     </div>
-    <div style="font-size:11px;color:#64748b;margin-top:8px;">
-      共顯示 <b>${filteredClients.length}</b> 戶客戶（全部 <b>${prodCustCount}</b> 戶）。同額採並列排名；片與個分流顯示；零淨額客戶毛利率標示為「不適用」。
+    <div class="dong-prod-ranking-status" style="font-size:11px;color:#64748b;margin-top:8px;">
+      <span>目前顯示 <b>${visibleClients.length}</b> 戶／符合條件共 <b>${matchingClientCount}</b> 戶。符合條件客戶${matchingUnmatchedSheets?'已計算':'出貨'}重量合計 <b>${fmt(Math.round(matchingWeightKg))} kg</b>${matchingUnmatchedSheets?`（已計 ${fmt(matchingMatchedSheets)}/${fmt(matchingMatchedSheets+matchingUnmatchedSheets)} 片）。`:'，規格匹配 100.0%。'}同額採並列排名；片與個分流顯示；零淨額客戶毛利率標示為「不適用」。</span>
+      ${matchingClientCount>15?`<button type="button" data-dong-prod-expand="${showAllClients?'collapse':'all'}" class="improve-btn" style="margin-left:8px;padding:4px 10px;font-size:11px;">${showAllClients?'收合為前 15 戶':'顯示全部客戶'}</button>`:''}
     </div>
   `;
  }
@@ -8046,11 +8154,13 @@ const priorOpen=openImprove;openImprove=function(id){
 
   let currentDongSearch='';
 
+  let currentDongShowAll={combined:false,clients:false};
+
   const updateDongDisplay=()=>{
 
    const dzBox=(detail.querySelector?detail.querySelector('#dongDrilldownContainer'):null)||document.getElementById('dongDrilldownContainer');
 
-   if(dzBox)dzBox.innerHTML=renderDongDrilldownHtml(mode,drillMonth,cutoffDate,currentDongRegion,currentDongTab,currentDongSort,currentDongSearch);
+   if(dzBox)dzBox.innerHTML=renderDongDrilldownHtml(mode,drillMonth,cutoffDate,currentDongRegion,currentDongTab,currentDongSort,currentDongSearch,!!currentDongShowAll[currentDongTab]);
 
   };
 
@@ -8089,6 +8199,18 @@ const priorOpen=openImprove;openImprove=function(id){
     if(sortBtn&&sortBtn.dataset&&sortBtn.dataset.dongSort){
 
      currentDongSort=sortBtn.dataset.dongSort;
+
+     updateDongDisplay();
+
+     return;
+
+    }
+
+    const expandBtn=e.target&&e.target.closest?e.target.closest('[data-dong-expand]'):null;
+
+    if(expandBtn&&expandBtn.dataset&&expandBtn.dataset.dongExpand){
+
+     currentDongShowAll[currentDongTab]=(expandBtn.dataset.dongExpand==='all');
 
      updateDongDisplay();
 
@@ -8140,11 +8262,13 @@ const priorOpen=openImprove;openImprove=function(id){
 
   let currentDongProdSearch='';
 
+  let currentDongProdShowAll=false;
+
   const updateDongProdDisplay=()=>{
 
    const dpBox=(detail.querySelector?detail.querySelector('#dongProductContainer'):null)||document.getElementById('dongProductContainer');
 
-   if(dpBox)dpBox.innerHTML=renderDongProductHtml(mode,drillMonth,cutoffDate,currentDongProdRegion,currentDongProdTab,currentDongProdSort,currentDongProdSearch);
+   if(dpBox)dpBox.innerHTML=renderDongProductHtml(mode,drillMonth,cutoffDate,currentDongProdRegion,currentDongProdTab,currentDongProdSort,currentDongProdSearch,currentDongProdShowAll);
 
   };
 
@@ -8183,6 +8307,18 @@ const priorOpen=openImprove;openImprove=function(id){
     if(sortBtn&&sortBtn.dataset&&sortBtn.dataset.dongProdSort){
 
      currentDongProdSort=sortBtn.dataset.dongProdSort;
+
+     updateDongProdDisplay();
+
+     return;
+
+    }
+
+    const expandBtn=e.target&&e.target.closest?e.target.closest('[data-dong-prod-expand]'):null;
+
+    if(expandBtn&&expandBtn.dataset&&expandBtn.dataset.dongProdExpand){
+
+     currentDongProdShowAll=(expandBtn.dataset.dongProdExpand==='all');
 
      updateDongProdDisplay();
 
@@ -8231,6 +8367,18 @@ const priorOpen=openImprove;openImprove=function(id){
 
 
 document.addEventListener('click',e=>{
+
+ const dongSummaryExpandBtn=e.target.closest('[data-dong-summary-expand]');
+
+ if(dongSummaryExpandBtn&&dongSummaryExpandBtn.dataset.dongSummaryExpand){
+
+  currentDongSummaryShowAll=(dongSummaryExpandBtn.dataset.dongSummaryExpand==='all');
+
+  render();
+
+  return;
+
+ }
 
  const b=e.target.closest('[data-decision]');
 

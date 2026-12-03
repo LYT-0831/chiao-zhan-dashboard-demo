@@ -4473,11 +4473,11 @@ const IMPROVE={
 
     steps:[
 
-      ['分區檢視','依 7 區（A、C、D、G、J、中I、省區）檢視訂購片數、淨額與毛利率差異。'],
+      ['分區檢視','依五大區域檢視訂購片數、淨額與毛利率差異。'],
 
       ['品類分流','區分「東澤」、「東澤特規」、「東澤特規+」三類規格結構與單價變化。'],
 
-      ['客戶排行','按東澤分析範圍淨額由高至低排列 80 戶客戶，標記零分母與異動。'],
+      ['客戶排行','依目前篩選範圍檢視客戶排行，標記零分母與異動。'],
 
       ['出貨追蹤','恪遵事件日期規格，核對各案已出貨與待出貨進度。'],
 
@@ -4487,7 +4487,7 @@ const IMPROVE={
 
     rules:{
 
-      '範圍口徑':['物料訂購單專用','中類限定三類','依 7 區文字過濾並嚴格排除桃 J 9 戶','不添加汐止區排除'],
+      '範圍口徑':['涵蓋物料及製品訂購單','中類限定東澤、東澤特規、東澤特規+','涵蓋五大區、桃 H 與各區現銷；排除分公司'],
 
       '數據規格':['以淨額為主保留總額','毛利沿用來源欄位','零分母毛利率顯示不適用（N/A）','同額採並列排名'],
 
@@ -4499,7 +4499,7 @@ const IMPROVE={
 
   dongProduct:{
 
-    title:'東澤指定客戶製品訂購單桃園區追蹤（定案規格）',
+    title:'東澤製品訂購單追蹤',
 
     subtitle:'掌握壓克力加工製品之接單、客戶與實際出貨進度',
 
@@ -4507,7 +4507,7 @@ const IMPROVE={
 
       ['結構掌握','掌握製品訂購數量（片／個嚴格分開統計）與實際出貨進度。'],
 
-      ['品類分析','檢視東澤、製品、東澤特規等 6 大中類之規模與毛利率結構。'],
+      ['品類分析','檢視東澤、東澤特規、東澤特規+ 三類之規模與毛利率結構。'],
 
       ['客戶排行','依訂單淨額檢視主要製品客戶，標註片／個數量分佈與毛利。'],
 
@@ -4519,7 +4519,7 @@ const IMPROVE={
 
     rules:{
 
-      '範圍口徑':['訂購單別＝製品訂購單','中類限定 6 類','依東澤分析檔 7 區客戶範圍（桃J排除9戶，無汐止排除）'],
+      '範圍口徑':['訂購單別＝製品訂購單','中類限定東澤、東澤特規、東澤特規+','涵蓋五大區、桃 H 與各區現銷；排除分公司'],
 
       '數據規格':['數量單位「片」與「個」嚴格分開統計，絕不加總','以淨額為主保留毛利','出貨事件恪遵實際出貨日 <= 查詢截止日'],
 
@@ -7118,7 +7118,7 @@ function renderDongDrilldownHtml(mode, drillMonth, cutoffDate, filterRegion='全
     ${tabBarHtml}
     ${tabContentHtml}
     <div class="note" style="margin-top:12px;font-size:11px;color:#64748b;line-height:1.5;">
-      <b>正式追蹤規範：</b>東澤營運與客戶追蹤整合專區（含東澤物料專區與東澤指定客戶製品訂購單追蹤，東澤指定客戶物料訂購單追蹤）；依東澤分析檔 7 區客戶範圍（桃J排除9戶，無汐止排除）。數量單位「片」與「個」嚴格分開統計，絕不混合加總；銷售以淨額為主；模冠等零淨額客戶毛利率標示為不適用；同額採並列排名。出貨統計恪遵事件日期規格。
+      <b>正式追蹤規範：</b>東澤整合物料及製品訂購單，中類限定東澤、東澤特規、東澤特規+；涵蓋五大區、桃 H 與各區現銷，排除分公司。數量單位「片」與「個」嚴格分開統計，絕不混合加總；銷售以淨額為主；模冠等零淨額客戶毛利率標示為不適用；同額採並列排名。出貨統計恪遵事件日期規格。
     </div>
   </div>
  `;
@@ -7149,12 +7149,12 @@ function getDongProductDecision(summaryObj){
 
  return {
   id:'dongProduct',
-  title:'東澤指定客戶製品訂購單桃園區追蹤（定案規格）',
+  title:'東澤製品訂購單追蹤',
   evidence:`${scope}製品追蹤範圍合計淨額 ${money(net)}，毛利 ${money(margin)}（毛利率 ${gm.toFixed(2)}%）；訂購數量共 ${fmt(sheets)} 片＋${fmt(pcs)} 個（單位嚴格分開統計），已出貨 ${fmt(shippedSheets)} 片＋${fmt(shippedPcs)} 個（出貨金額 ${money(shippedNet)}）。`,
   action:'掌握壓克力加工製品中類與客戶接單結構，落實「片／個」嚴格分流；追蹤各案實際出貨進度與偏低毛利率案件，落實客觀查核。',
   owner:'製品業務主管＋生產出貨窗口',
   check:'建議 7 日內完成未出貨訂單進度核對；定期追蹤客戶製品單價與毛利水準，確保交期無虞。',
-  missing:'限定製品訂購單與 6 大中類；沿用東澤指定客戶範圍（桃J排除9戶，無汐止排除）；出貨統計恪遵事件日期規格（實際出貨日 <= 查詢截止日）。數量單位「片」與「個」嚴格分開統計，不予加總。',
+  missing:'限定製品訂購單，中類為東澤、東澤特規、東澤特規+；涵蓋五大區、桃 H 與各區現銷，排除分公司；出貨統計恪遵事件日期規格（實際出貨日 <= 查詢截止日）。數量單位「片」與「個」嚴格分開統計，不予加總。',
   rows:lowGmClients.slice(0,5).map(c=>[c.name,money(c.net)+' / '+(c.unit_str || ((c.units?.['片']?fmt(c.units['片'])+' 片':'')+(c.units?.['個']?(c.units?.['片']?'、':'')+fmt(c.units['個'])+' 個':'')||'-')),(c.gm!=null?c.gm.toFixed(2)+'%':'不適用')+`（毛利 ${money(c.margin)}）`]),
   headers:['查核客戶','訂單淨額 / 數量（片/個）','毛利率 / 毛利額'],
   drillMonth:(isWeek?(summaryObj.key || selected):mk),
@@ -7554,14 +7554,14 @@ function renderDongProductHtml(mode, drillMonth, cutoffDate, filterRegion='全�
  return `
   <div class="dong-product-drilldown-wrapper" style="margin-top:14px;border:1px solid #cbd5e1;border-radius:8px;padding:16px;background:#ffffff;">
     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
-      <h3 style="margin:0;font-size:16px;color:#1e293b;">東澤指定客戶製品訂購單追蹤｜東澤指定客戶製品訂購單桃園區追蹤（定案規格） (${esc(scopeName)})</h3>
+      <h3 style="margin:0;font-size:16px;color:#1e293b;">東澤製品訂購單追蹤 (${esc(scopeName)})</h3>
       <span style="font-size:12px;color:#64748b;">查詢基準日：<b>${esc(cutoffDate)}</b></span>
     </div>
     ${kpiSectionHtml}
     ${tabBarHtml}
     ${tabContentHtml}
     <div class="note" style="margin-top:12px;font-size:11px;color:#64748b;line-height:1.5;">
-      <b>正式追蹤規範：</b>製品訂購單專用；中類限定 6 類；沿用東澤指定客戶範圍（桃J排除9戶，無汐止排除）。數量單位「片」與「個」嚴格分開統計，絕不加總；銷售以淨額為主；模冠等零淨額客戶毛利率標示為不適用；同額採並列排名。出貨統計恪遵事件日期規格。
+      <b>正式追蹤規範：</b>製品訂購單專用；中類限定東澤、東澤特規、東澤特規+；涵蓋五大區、桃 H 與各區現銷，排除分公司。數量單位「片」與「個」嚴格分開統計，絕不加總；銷售以淨額為主；模冠等零淨額客戶毛利率標示為不適用；同額採並列排名。出貨統計恪遵事件日期規格。
     </div>
   </div>
  `;

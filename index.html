@@ -2,12 +2,12 @@
 
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 
-<title>巧展｜董事長營運洞察（11/29 出退整合版）</title>
+<title>巧展｜董事長營運洞察（12/06 出退整合版）</title>
 
-<script src="./dashboard_data_core.js?v=20261129-opt2"></script>
+<script src="./dashboard_data_core.js?v=20261206-offline"></script>
 <script>
   // 統一由 index.html 管理本次正式部署版本，全域資料檔與分檔自動連動
-  window.BUNDLE_VERSION = '20261122';
+  window.BUNDLE_VERSION = '20261206-offline';
 </script>
 
 <style>
@@ -118,7 +118,7 @@ main{padding:14px 12px 40px}.block{background:#fff;border:1px solid var(--line);
 
 </style></head><body>
 
-<header><div class="wrap"><div class="brand-row"><div class="brand">巧展實業｜董事長營運洞察</div><div class="badge" id="sourceBadge">動態管線接入版｜最新 2026/11/29</div></div><h1 id="title"></h1><div class="period" id="period"></div><div class="controls"><div class="datebox"><button id="prevBtn">‹</button><input id="datePicker" type="date"><span id="weekdayBadge" class="weekday-badge weekday"></span><button id="nextBtn">›</button></div><div class="switch"><button class="mode" data-mode="day">日</button><button class="mode" data-mode="week">週</button><button class="mode active" data-mode="month">月</button><button class="mode" data-mode="ytd">YTD</button></div></div>
+<header><div class="wrap"><div class="brand-row"><div class="brand">巧展實業｜董事長營運洞察</div><div class="badge" id="sourceBadge">動態管線接入版｜最新 2026/12/06</div></div><h1 id="title"></h1><div class="period" id="period"></div><div class="controls"><div class="datebox"><button id="prevBtn">‹</button><input id="datePicker" type="date"><span id="weekdayBadge" class="weekday-badge weekday"></span><button id="nextBtn">›</button></div><div class="switch"><button class="mode" data-mode="day">日</button><button class="mode" data-mode="week">週</button><button class="mode active" data-mode="month">月</button><button class="mode" data-mode="ytd">YTD</button></div></div>
 
 <div id="monthCompareBar" style="display:none;margin-top:10px;padding:8px 14px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;font-size:12px;align-items:center;gap:14px;flex-wrap:wrap;">
 
@@ -144,7 +144,7 @@ main{padding:14px 12px 40px}.block{background:#fff;border:1px solid var(--line);
 
 </div><div class="data-note" id="dataNote"></div><div class="data-note" id="sourceStatusBar" style="display:flex;gap:14px;flex-wrap:wrap;background:#edf4fb;border:1px solid #c9dcf0;color:#153e72;font-size:12px;"><span>📦 <b>訂單資料：</b>涵蓋至 <b id="statOrdersCoverage">2026/11/29</b>（最後訂單 <b id="statOrdersLastTrade">2026/11/21</b>）</span><span>✍️ <b>每日簽核：</b>最新記錄至 <b id="statSignDate">2026/11/29</b></span><span>📑 <b>正式營業實績：</b>更新至 <b id="statActualDate">10 月</b>（正式月報）</span><span>⚙️ <b>設備實際產量：</b>更新至 <b id="statEquipDate">10 月</b>（正式月報）</span></div><div class="nav"><a href="#summary">本期先看</a><a href="#indicatorMap">七指標</a><a href="#overview">摘要</a><a href="#machine">設備</a><a href="#signoff">簽核</a><a href="#target">目標</a><a href="#customer">核心客戶</a><a href="#new">新客</a><a href="#dormant">舊客</a><a href="#shipment">未出貨</a><a href="#product">產品</a><a href="#dong">東澤</a></div></div></header>
 <div id="shipmentNoticeBanner" style="background:#e0f2fe;border-bottom:1px solid #bae6fd;padding:8px 18px;font-size:12px;color:#0369a1;display:flex;align-items:center;justify-content:space-between;">
-  <span>📦 <b>11/29 出退整合版：</b>依巧展 ERP 截至 2026/11/29 完整訂單（含出退）與簽核資料建置，全指標採「實際出貨日認列出貨、實際出退日認列退貨」之出退整合口徑，完工未出貨採獨立工單快照，每日簽核更新至 11/29。<span style="display:inline-block;margin-left:6px;color:#0369a1;font-size:11px;">（⚠️ 退貨成本與毛利係依原料製程比例估算之試算口徑，待 ERP 正式銷退成本認列報表審定，未宣稱財務對帳全數完成）</span></span>
+  <span>📦 <b>12/06 出退整合版：</b>依巧展 ERP 截至 2026/12/06 完整訂單（含出退）與簽核資料建置，全指標採「實際出貨日認列出貨、實際出退日認列退貨」之出退整合口徑；最新版 ERP 回寫 11/26 出貨淨額 −79 元、11/27 −46 元，相關日、週、月及 YTD 以最新來源統一計算，完工未出貨採獨立工單快照，每日簽核更新至 12/06。<span style="display:inline-block;margin-left:6px;color:#0369a1;font-size:11px;">（⚠️ 退貨成本與毛利係依原料製程比例估算之試算口徑，待 ERP 正式銷退成本認列報表審定，未宣稱財務對帳全數完成）</span></span>
   <span style="font-weight:bold;color:#0284c7;background:#fff;padding:2px 8px;border-radius:12px;border:1px solid #7dd3fc;">獨立驗證版</span>
 </div>
 
@@ -234,7 +234,7 @@ main{padding:14px 12px 40px}.block{background:#fff;border:1px solid var(--line);
 
 <section class="block" id="dong"><div class="block-title purplebar">東澤分析專區</div><div class="content" id="dongContent"></div><div class="improve-footer"><button class="improve-btn" data-improve="dong">查看改善方式</button></div></section>
 
-<div class="footer">出貨單／訂單最新至 2026/11/29，簽核至 2026/11/29；巧展管理月 26～25；月度資料（營業實績、設備產能、製品生產、大圖廠務）已更新至 2026 年 10 月，其餘動態接入。</div>
+<div class="footer">出貨單／訂單最新至 2026/12/06，簽核至 2026/12/06；巧展管理月 26～25；月度資料（營業實績、設備產能、製品生產、大圖廠務）已更新至 2026 年 10 月，其餘動態接入。</div>
 
 </main>
 
@@ -1045,7 +1045,7 @@ function signTrendRows(maxMonth){
   for(let m=1;m<=maxMonth;m++){
     const k=`2026-${pad(m)}`;
     const dynM=DYN?.periods?.month?.[k];
-    const isUnfin = (m === 11);
+    const isUnfin = Boolean(dynM?.effectiveEnd && dynM?.end && dynM.effectiveEnd < dynM.end);
     const signCutoffMD = (DYN?.sourcesMeta?.signoff?.latest || "2026-11-22").slice(5).replace("-","/"); const mLabel = isUnfin ? `${m} 月 <span style="font-size:11px;color:#c2410c;font-weight:normal;">(未完整，截至 ${signCutoffMD})</span>` : `${m} 月`;
     if(dynM&&dynM.signoff){
       rows+=`<tr><td>${mLabel}</td><td class="num">${fmt(dynM.signoff.total)}</td><td class="num">${dynM.signoff.otherShare!=null?dynM.signoff.otherShare.toFixed(2)+'%':'-'}</td><td class="num">${dynM.signoff.managerShare!=null?dynM.signoff.managerShare.toFixed(2)+'%':'-'}</td></tr>`;
@@ -3687,12 +3687,12 @@ function render(){
           const priorWo = mergedPrior.summary.completedUnshippedWorkOrders || 0;
           const priorOrd = mergedPrior.summary.orders || 0;
           const priorAmt = mergedPrior.summary.completedUnshippedAmt || 0;
-          shipCalloutHtml = `<div class="warn" style="margin-top:8px;background:#f0f9ff;border:1px solid #bae6fd;color:#0369a1;font-size:12px;line-height:1.7;"><b>ℹ️ 未完整管理月存量提示：</b>${esc(key)} 管理月尚未完整，資料統計至 ${esc(snapshotDate)}。較前期（${priorSnap} 期末 ${fmt(priorWo)} 工單／${fmt(priorOrd)} 訂單／${money(priorAmt)}），${shipRegionNote}完工未出貨${diffWoTxt}、${diffOrdTxt}、${diffAmtTxt}。因本期天數未達完整月，存量增減僅反映兩時點快照淨差，不呈現月增率（MoM %），亦不描述為已出貨消化。<br><span style="margin-top:4px;display:inline-block;color:#0c4a6e;">前期採先前 ERP 匯出資料重建並保存的歷史基準；本期採 11/29 最新完整 ERP。兩期資料版本不同，差額可能包含歷史補登或作廢影響，不宜直接視為純粹的營運改善。</span></div>`;
+          shipCalloutHtml = `<div class="warn" style="margin-top:8px;background:#f0f9ff;border:1px solid #bae6fd;color:#0369a1;font-size:12px;line-height:1.7;"><b>ℹ️ 未完整管理月存量提示：</b>${esc(key)} 管理月尚未完整，資料統計至 ${esc(snapshotDate)}。較前期（${priorSnap} 期末 ${fmt(priorWo)} 工單／${fmt(priorOrd)} 訂單／${money(priorAmt)}），${shipRegionNote}完工未出貨${diffWoTxt}、${diffOrdTxt}、${diffAmtTxt}。因本期天數未達完整月，存量增減僅反映兩時點快照淨差，不呈現月增率（MoM %），亦不描述為已出貨消化。<br><span style="margin-top:4px;display:inline-block;color:#0c4a6e;">前期採先前 ERP 匯出資料重建並保存的歷史基準；本期採 ${snapshotDate > '2026-11-29' ? '12/06' : '11/29'} ERP 匯出資料。兩期資料版本不同，差額可能包含歷史補登或作廢影響，不宜直接視為純粹的營運改善。</span></div>`;
         }
       }
     }
 
-    if (mode === 'day' && shipSource?.versionComparison) {
+    if (['day','month','ytd'].includes(mode) && shipSource?.versionComparison) {
       const vc = shipSource.versionComparison;
       const accepted = vc.acceptedSnapshot || {};
       const latestErp = vc.latestErpRecalculation || {};
@@ -3762,7 +3762,7 @@ ${shipCalloutHtml}`;
   let signManagerShare = s?.signoff?.managerShare!=null?s.signoff.managerShare:0;
 
   const curMgmtMonth = (mode === 'month') ? key : (s?.end ? mgmtKey(s?.end || selected) : '2026-10');
-  let maxM = Math.min(Number(curMgmtMonth.slice(5)) || 10, 11);
+  let maxM = Math.min(Number(curMgmtMonth.slice(5)) || 10, 12);
 
   let modeText=mode==='day'?'單日':mode==='week'?'單週':mode==='month'?'本月':'YTD';
 
@@ -3776,7 +3776,7 @@ ${shipCalloutHtml}`;
 
   const signoffTableNote = (mode === 'day' || mode === 'week') 
     ? `<div style="margin-top:14px;padding:8px 12px;background:#f8fafc;border-left:3px solid #6366f1;font-size:12px;color:#475569;">
-        <b>📌 月度歷史簽核趨勢參考：</b>下方表格呈現全公司 1～10 月度整體簽核趨勢，非所選${mode==='day'?'單日':'單週'}數據。${mode==='day'?'單日':'單週'}統計請以上方 KPI 卡片為準。
+        <b>📌 月度歷史簽核趨勢參考：</b>下方表格呈現全公司 1～${maxM} 月度整體簽核趨勢，非所選${mode==='day'?'單日':'單週'}數據。${mode==='day'?'單日':'單週'}統計請以上方 KPI 卡片為準。
        </div>`
     : '';
   const signoffTableTh = (mode === 'day' || mode === 'week') ? '月份（月度歷史趨勢參考）' : '月份';

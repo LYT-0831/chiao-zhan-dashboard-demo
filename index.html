@@ -2,12 +2,12 @@
 
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 
-<title>巧展｜董事長營運洞察（12/06 出退整合版）</title>
+<title>巧展｜董事長營運洞察（12/14 出退整合版）</title>
 
-<script src="./dashboard_data_core.js?v=202611-official-offline"></script>
+<script src="./dashboard_data_core.js?v=20261214-audit1"></script>
 <script>
   // 統一由 index.html 管理本次正式部署版本，全域資料檔與分檔自動連動
-  window.BUNDLE_VERSION = '202611-official-offline';
+  window.BUNDLE_VERSION = '20261214-audit1';
 </script>
 
 <style>
@@ -118,7 +118,7 @@ main{padding:14px 12px 40px}.block{background:#fff;border:1px solid var(--line);
 
 </style></head><body>
 
-<header><div class="wrap"><div class="brand-row"><div class="brand">巧展實業｜董事長營運洞察</div><div class="badge" id="sourceBadge">動態管線接入版｜最新 2026/12/06</div></div><h1 id="title"></h1><div class="period" id="period"></div><div class="controls"><div class="datebox"><button id="prevBtn">‹</button><input id="datePicker" type="date"><span id="weekdayBadge" class="weekday-badge weekday"></span><button id="nextBtn">›</button></div><div class="switch"><button class="mode" data-mode="day">日</button><button class="mode" data-mode="week">週</button><button class="mode active" data-mode="month">月</button><button class="mode" data-mode="ytd">YTD</button></div></div>
+<header><div class="wrap"><div class="brand-row"><div class="brand">巧展實業｜董事長營運洞察</div><div class="badge" id="sourceBadge">動態管線接入版｜最新 2026/12/14</div></div><h1 id="title"></h1><div class="period" id="period"></div><div class="controls"><div class="datebox"><button id="prevBtn">‹</button><input id="datePicker" type="date"><span id="weekdayBadge" class="weekday-badge weekday"></span><button id="nextBtn">›</button></div><div class="switch"><button class="mode" data-mode="day">日</button><button class="mode" data-mode="week">週</button><button class="mode active" data-mode="month">月</button><button class="mode" data-mode="ytd">YTD</button></div></div>
 
 <div id="monthCompareBar" style="display:none;margin-top:10px;padding:8px 14px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;font-size:12px;align-items:center;gap:14px;flex-wrap:wrap;">
 
@@ -144,7 +144,7 @@ main{padding:14px 12px 40px}.block{background:#fff;border:1px solid var(--line);
 
 </div><div class="data-note" id="dataNote"></div><div class="data-note" id="sourceStatusBar" style="display:flex;gap:14px;flex-wrap:wrap;background:#edf4fb;border:1px solid #c9dcf0;color:#153e72;font-size:12px;"><span>📦 <b>訂單資料：</b>涵蓋至 <b id="statOrdersCoverage">2026/11/29</b>（最後訂單 <b id="statOrdersLastTrade">2026/11/21</b>）</span><span>✍️ <b>每日簽核：</b>最新記錄至 <b id="statSignDate">2026/11/29</b></span><span>📑 <b>正式營業實績：</b>更新至 <b id="statActualDate">10 月</b>（正式月報）</span><span>⚙️ <b>設備實際產量：</b>更新至 <b id="statEquipDate">10 月</b>（正式月報）</span></div><div class="nav"><a href="#summary">本期先看</a><a href="#indicatorMap">七指標</a><a href="#overview">摘要</a><a href="#machine">設備</a><a href="#signoff">簽核</a><a href="#target">目標</a><a href="#customer">核心客戶</a><a href="#new">新客</a><a href="#dormant">舊客</a><a href="#shipment">未出貨</a><a href="#product">產品</a><a href="#dong">東澤</a></div></div></header>
 <div id="shipmentNoticeBanner" style="background:#e0f2fe;border-bottom:1px solid #bae6fd;padding:8px 18px;font-size:12px;color:#0369a1;display:flex;align-items:center;justify-content:space-between;">
-  <span>📦 <b>12/06 出退整合版：</b>依巧展 ERP 截至 2026/12/06 完整訂單（含出退）與簽核資料建置，全指標採「實際出貨日認列出貨、實際出退日認列退貨」之出退整合口徑；最新版 ERP 回寫 11/26 出貨淨額 −79 元、11/27 −46 元，相關日、週、月及 YTD 以最新來源統一計算，完工未出貨採獨立工單快照，每日簽核更新至 12/06。<span style="display:inline-block;margin-left:6px;color:#0369a1;font-size:11px;">（⚠️ 退貨成本與毛利係依原料製程比例估算之試算口徑，待 ERP 正式銷退成本認列報表審定，未宣稱財務對帳全數完成）</span></span>
+  <span>📦 <b>12/14 出退整合版：</b>依巧展 ERP 截至 2026/12/14 來源訂單（含出退）與簽核資料建置，全指標採「實際出貨日認列出貨、實際出退日認列退貨」之出退整合口徑；12/14 ERP 對歷史明細有回寫與移除，相關 ERP 日、週、月及 YTD 以最新來源計算；歷史完工未出貨快照維持原版本，跨版本差額不宜直接視為營運變化，完工未出貨採獨立工單快照，每日簽核更新至 12/12。<span style="display:inline-block;margin-left:6px;color:#0369a1;font-size:11px;">（⚠️ 退貨成本與毛利係依原料製程比例估算之試算口徑，待 ERP 正式銷退成本認列報表審定，未宣稱財務對帳全數完成）</span></span>
   <span style="font-weight:bold;color:#0284c7;background:#fff;padding:2px 8px;border-radius:12px;border:1px solid #7dd3fc;">獨立驗證版</span>
 </div>
 
@@ -234,7 +234,7 @@ main{padding:14px 12px 40px}.block{background:#fff;border:1px solid var(--line);
 
 <section class="block" id="dong"><div class="block-title purplebar">東澤分析專區</div><div class="content" id="dongContent"></div><div class="improve-footer"><button class="improve-btn" data-improve="dong">查看改善方式</button></div></section>
 
-<div class="footer">出貨單／訂單最新至 2026/12/06，簽核至 2026/12/06；巧展管理月 26～25；月度資料（營業實績、設備產能、製品生產、大圖廠務）已更新至 2026 年 11 月，其餘動態接入。</div>
+<div class="footer">出貨單／訂單來源截止 2026/12/14，簽核至 2026/12/12；巧展管理月 26～25；月度資料（營業實績、設備產能、製品生產、大圖廠務）已更新至 2026 年 11 月，其餘動態接入。</div>
 
 </main>
 
@@ -872,6 +872,12 @@ function getSummary(selected){
 
 }
 
+function signCoverageForView(s, selected) {
+  const latest = DYN?.sourcesMeta?.signoff?.latest;
+  const start = s?.start || selected;
+  const end = s?.effectiveEnd || s?.end || selected;
+  return { latest, unavailable: !!(latest && start && start > latest), partial: !!(latest && start && end && start <= latest && end > latest) };
+}
 function viewLabel(s,key){
   if(mode==='day'){
     const dt = s?.start || key;
@@ -882,7 +888,11 @@ function viewLabel(s,key){
     return `${fmtDateW(dt)} 單日${!hasOrders(s)?'（當日無訂單交易）':''}`;
   }
 
-  if(mode==='week')return `${fmtDateW(s?.start)}–${fmtDateW(s?.end)}（週一至週日${s?.partial?'，資料截至最新日':''}）`;
+  if(mode==='week'){
+    const cutoff=DYN?.sourcesMeta?.orders?.coverageEnd || DYN?.maxDate;
+    const incomplete=!!(cutoff && s?.end && s.end>cutoff);
+    return `${fmtDateW(s?.start)}–${fmtDateW(s?.end)}（週一至週日${incomplete?`，進行中，資料截至 ${fmtDateW(cutoff)}`:''}）`;
+  }
 
   if(mode==='month'){
 
@@ -2759,6 +2769,8 @@ function render(){
   if(mode === 'month') {
     const mEndStr = mgmtMonthEnd(key);
     baseCutoff = (s?.effectiveEnd && s.effectiveEnd < mEndStr) ? s.effectiveEnd : ((ordCutoff < mEndStr) ? ordCutoff : (s?.end || mEndStr));
+  } else if(mode === 'week') {
+    baseCutoff = (s?.effectiveEnd && s.effectiveEnd < baseCutoff) ? s.effectiveEnd : ((ordCutoff < baseCutoff) ? ordCutoff : baseCutoff);
   } else if(mode === 'ytd') {
     baseCutoff = (s?.effectiveEnd && s.effectiveEnd < ordCutoff) ? s.effectiveEnd : ordCutoff;
   }
@@ -2906,7 +2918,10 @@ function render(){
 
 
 
-  if(s?.signoff){
+  const signCoverage = signCoverageForView(s, selected);
+  if(signCoverage.unavailable){
+    items.push(`${tag('簽核','purple')}<strong>所選期間簽核資料待提供</strong>，最新記錄截至 ${fmtDate(signCoverage.latest)}`);
+  } else if(s?.signoff){
 
     let signOShare = s.signoff.otherShare != null ? s.signoff.otherShare.toFixed(2)+'%' : '-';
 
@@ -2918,7 +2933,7 @@ function render(){
 
     const weekendSignNote = isWeekendSignDay ? '（需確認是否為非產線工作日／集中過帳）' : '';
 
-    items.push(`${tag('簽核','purple')}<strong>${signScope}現場簽核占比 ${signOShare}</strong>，副理帳號占比 ${signMShare}${weekendSignNote}`);
+    items.push(`${tag('簽核','purple')}<strong>${signScope}現場簽核占比 ${signOShare}</strong>，副理帳號占比 ${signMShare}${weekendSignNote}${signCoverage.partial ? `（簽核截至 ${fmtDate(signCoverage.latest)}；後續待提供）` : ''}`);
 
   } else if(mode==='month'||mode==='ytd'){
 
@@ -3024,7 +3039,7 @@ function render(){
     } else if(selected==='2026-10-10'||selected==='2026-10-11'||selected==='2026-10-18'){
       $('overviewContent').innerHTML=`<div class="kpis"><div class="kpi"><small>出貨單淨額</small><b class="blue">0 元</b><div class="change flat">當日無訂單（休假日）</div></div><div class="kpi"><small>出貨毛利率</small><b>-</b><div class="change flat">休假日無訂單</div></div><div class="kpi"><small>出貨客戶數</small><b>0 戶</b><div class="change flat">-</div></div><div class="kpi"><small>已出貨訂單數</small><b>0 單</b><div class="change flat">-</div></div></div><div class="callout"><b>期間口徑：</b>${viewLabel(s,key)}。已確認為休假日／非營業日，當日無訂單交易。簽核數據如實獨立呈現。</div>`;
     } else {
-      $('overviewContent').innerHTML=`<div class="kpis"><div class="kpi"><small>出貨單淨額</small><b class="blue">0 元</b><div class="change flat">當日無訂單交易</div></div><div class="kpi"><small>出貨毛利率</small><b>-</b><div class="change flat">無訂單交易</div></div><div class="kpi"><small>出貨客戶數</small><b>0 戶</b><div class="change flat">-</div></div><div class="kpi"><small>已出貨訂單數</small><b>0 單</b><div class="change flat">-</div></div></div><div class="callout"><b>期間口徑：</b>${viewLabel(s,key)}。當日無訂單交易。簽核維持當日實際快照。</div>`;
+      $('overviewContent').innerHTML=`<div class="kpis"><div class="kpi"><small>出貨單淨額</small><b class="blue">0 元</b><div class="change flat">當日無訂單交易</div></div><div class="kpi"><small>出貨毛利率</small><b>-</b><div class="change flat">無訂單交易</div></div><div class="kpi"><small>出貨客戶數</small><b>0 戶</b><div class="change flat">-</div></div><div class="kpi"><small>已出貨訂單數</small><b>0 單</b><div class="change flat">-</div></div></div><div class="callout"><b>期間口徑：</b>${viewLabel(s,key)}。當日無訂單交易。${signCoverageForView(s, selected).unavailable ? '簽核資料待提供。' : '簽核維持當日實際快照。'}</div>`;
     }
 
   } else if(mode==='day'&& selected==='2026-10-23'){
@@ -3688,7 +3703,7 @@ function render(){
           const priorWo = mergedPrior.summary.completedUnshippedWorkOrders || 0;
           const priorOrd = mergedPrior.summary.orders || 0;
           const priorAmt = mergedPrior.summary.completedUnshippedAmt || 0;
-          shipCalloutHtml = `<div class="warn" style="margin-top:8px;background:#f0f9ff;border:1px solid #bae6fd;color:#0369a1;font-size:12px;line-height:1.7;"><b>ℹ️ 未完整管理月存量提示：</b>${esc(key)} 管理月尚未完整，資料統計至 ${esc(snapshotDate)}。較前期（${priorSnap} 期末 ${fmt(priorWo)} 工單／${fmt(priorOrd)} 訂單／${money(priorAmt)}），${shipRegionNote}完工未出貨${diffWoTxt}、${diffOrdTxt}、${diffAmtTxt}。因本期天數未達完整月，存量增減僅反映兩時點快照淨差，不呈現月增率（MoM %），亦不描述為已出貨消化。<br><span style="margin-top:4px;display:inline-block;color:#0c4a6e;">前期採先前 ERP 匯出資料重建並保存的歷史基準；本期採 ${snapshotDate > '2026-11-29' ? '12/06' : '11/29'} ERP 匯出資料。兩期資料版本不同，差額可能包含歷史補登或作廢影響，不宜直接視為純粹的營運改善。</span></div>`;
+          shipCalloutHtml = `<div class="warn" style="margin-top:8px;background:#f0f9ff;border:1px solid #bae6fd;color:#0369a1;font-size:12px;line-height:1.7;"><b>ℹ️ 未完整管理月存量提示：</b>${esc(key)} 管理月尚未完整，資料統計至 ${esc(snapshotDate)}。較前期（${priorSnap} 期末 ${fmt(priorWo)} 工單／${fmt(priorOrd)} 訂單／${money(priorAmt)}），${shipRegionNote}完工未出貨${diffWoTxt}、${diffOrdTxt}、${diffAmtTxt}。因本期天數未達完整月，存量增減僅反映兩時點快照淨差，不呈現月增率（MoM %），亦不描述為已出貨消化。<br><span style="margin-top:4px;display:inline-block;color:#0c4a6e;">前期採先前 ERP 匯出資料重建並保存的歷史基準；本期採 ${snapshotDate > '2026-12-06' ? '12/14' : (snapshotDate > '2026-11-29' ? '12/06' : '11/29')} ERP 匯出資料。兩期資料版本不同，差額可能包含歷史補登或作廢影響，不宜直接視為純粹的營運改善。</span></div>`;
         }
       }
     }
@@ -3774,14 +3789,19 @@ ${shipCalloutHtml}`;
   let insight=`${modeText}現場簽核占比 <b>${signOnsiteShare.toFixed(2)}%</b>，副理帳號占比 <b>${signManagerShare.toFixed(2)}%</b>。${weekendSignNote}`;
 
   let updateCutoff = DYN?.sourcesMeta?.signoff?.latest ? fmtDate(DYN.sourcesMeta.signoff.latest).slice(5) : ((typeof LATEST !== 'undefined' && LATEST) ? fmtDate(LATEST).slice(5) : '11/29');
+  const signViewCoverage = signCoverageForView(s, selected);
+  const signPartialNote = signViewCoverage.partial ? `<div class="warn">簽核資料僅截至 ${fmtDate(signViewCoverage.latest)}；此後日期待提供，以下為已取得資料的部分統計。</div>` : '';
+  const signKpis = signViewCoverage.unavailable
+    ? `<div class="warn"><b>所選期間簽核資料待提供：</b>最新記錄截至 ${fmtDate(signViewCoverage.latest)}；未取得的日期不得視為 0 筆。</div>`
+    : `<div class="kpis"><div class="kpi"><small>${modeText}總簽核</small><b>${fmt(signTotal)}</b><div class="note">筆</div></div><div class="kpi"><small>現場帳號簽核</small><b class="green">${signOnsiteShare.toFixed(2)}%</b><div class="note">${fmt(signOnsite)} 筆</div></div><div class="kpi"><small>副理帳號簽核</small><b class="orange">${signManagerShare.toFixed(2)}%</b><div class="note">${fmt(signManager)} 筆</div></div><div class="kpi"><small>資料更新狀態</small><b>截至 ${updateCutoff}</b><div class="note">支援日／週／月／YTD</div></div></div><div class="callout"><b>本期判讀：</b>${insight}</div>`;
 
   const signoffTableNote = (mode === 'day' || mode === 'week') 
     ? `<div style="margin-top:14px;padding:8px 12px;background:#f8fafc;border-left:3px solid #6366f1;font-size:12px;color:#475569;">
-        <b>📌 月度歷史簽核趨勢參考：</b>下方表格呈現全公司 1～${maxM} 月度整體簽核趨勢，非所選${mode==='day'?'單日':'單週'}數據。${mode==='day'?'單日':'單週'}統計請以上方 KPI 卡片為準。
+        <b>📌 月度歷史簽核趨勢參考：</b>下方表格呈現全公司 1～${maxM} 月度整體簽核趨勢，非所選${mode==='day'?'單日':'單週'}數據。${signViewCoverage.unavailable ? '所選期間簽核資料待提供。' : `${mode==='day'?'單日':'單週'}統計請以上方 KPI 卡片為準。`}
        </div>`
     : '';
   const signoffTableTh = (mode === 'day' || mode === 'week') ? '月份（月度歷史趨勢參考）' : '月份';
-  $('signoffContent').innerHTML=`<div class="kpis"><div class="kpi"><small>${modeText}總簽核</small><b>${fmt(signTotal)}</b><div class="note">筆</div></div><div class="kpi"><small>現場帳號簽核</small><b class="green">${signOnsiteShare.toFixed(2)}%</b><div class="note">${fmt(signOnsite)} 筆</div></div><div class="kpi"><small>副理帳號簽核</small><b class="orange">${signManagerShare.toFixed(2)}%</b><div class="note">${fmt(signManager)} 筆</div></div><div class="kpi"><small>資料更新狀態</small><b>截至 ${updateCutoff}</b><div class="note">支援日／週／月／YTD</div></div></div><div class="callout"><b>本期判讀：</b>${insight}</div>${signoffTableNote}<table><thead><tr><th>${signoffTableTh}</th><th class="num">總簽核</th><th class="num">現場占比</th><th class="num">副理占比</th></tr></thead><tbody>${signTrendRows(maxM)}</tbody></table><div class="manage"><b>帳號口徑：</b>admin、admin1、Dora 合併視為江副理帳號；其餘帳號列為現場簽核。每日簽核明細已全量動態重算；無 SLA 違規口徑，不隨意加註違背結論。</div>`;
+  $('signoffContent').innerHTML=`${signPartialNote}${signKpis}${signoffTableNote}<table><thead><tr><th>${signoffTableTh}</th><th class="num">總簽核</th><th class="num">現場占比</th><th class="num">副理占比</th></tr></thead><tbody>${signTrendRows(maxM)}</tbody></table><div class="manage"><b>帳號口徑：</b>admin、admin1、Dora 合併視為江副理帳號；其餘帳號列為現場簽核。每日簽核明細已全量動態重算；無 SLA 違規口徑，不隨意加註違背結論。</div>`;
 
 
 
@@ -4769,7 +4789,11 @@ add('target','營業目標｜優先追蹤達成率較低的區域',`${cardPeriod
 
  const weekendSignNote=isWeekendSignDay?'（需確認是否為非產線工作日／集中過帳）':'';
 
- add('signoff','工作站簽核｜確認副理帳號使用原因',`${signScope}副理帳號 ${fmt(signManager)}／總簽核 ${fmt(signTotal)} 筆，占 ${signManagerShare.toFixed(2)}%${weekendSignNote}。`,'調出副理帳號簽核紀錄，按工作站、實際操作者、時間與代理原因分類，再決定教育或設備支援。','生產主管','完成副理帳號簽核原因分類後，持續追蹤副理帳號簽核占比及異常工作站變化；確認合理代理情境後，再訂定後續改善目標。','帳號占比不代表代簽率；缺工作站及事件明細，無法定位異常站點。');
+ const signViewCoverage = signCoverageForView(s, curDayStr);
+ const signEvidence = signViewCoverage.unavailable
+   ? `${signScope}簽核資料待提供；最新記錄截至 ${fmtDate(signViewCoverage.latest)}，未取得資料不視為 0 筆。`
+   : `${signScope}副理帳號 ${fmt(signManager)}／總簽核 ${fmt(signTotal)} 筆，占 ${signManagerShare.toFixed(2)}%${weekendSignNote}。${signViewCoverage.partial ? `簽核資料僅截至 ${fmtDate(signViewCoverage.latest)}，後續待提供。` : ''}`;
+ add('signoff','工作站簽核｜確認副理帳號使用原因',signEvidence,'調出副理帳號簽核紀錄，按工作站、實際操作者、時間與代理原因分類，再決定教育或設備支援。','生產主管','完成副理帳號簽核原因分類後，持續追蹤副理帳號簽核占比及異常工作站變化；確認合理代理情境後，再訂定後續改善目標。','帳號占比不代表代簽率；缺工作站及事件明細，無法定位異常站點。');
 
 
 
